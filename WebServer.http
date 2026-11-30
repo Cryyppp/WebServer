@@ -1,6 +1,36 @@
 @WebServer_HostAddress = http://localhost:5294
 
-GET {{WebServer_HostAddress}}/weatherforecast/
+### Elenca il catalogo
+GET {{WebServer_HostAddress}}/prodotti/
 Accept: application/json
 
-###
+### Crea un ordine
+POST {{WebServer_HostAddress}}/ordini/
+Content-Type: application/json
+
+{
+  "nomeCliente": "Mario Rossi",
+  "email": "mario.rossi@example.com",
+  "note": "Consegna in negozio",
+  "righe": [
+    {
+      "prodottoId": 1,
+      "quantita": 1,
+      "colore": "blu notte",
+      "taglia": "50"
+    },
+    {
+      "prodottoId": 8,
+      "quantita": 2,
+      "colore": "blu"
+    }
+  ]
+}
+
+### Elenca gli ordini
+GET {{WebServer_HostAddress}}/ordini/
+Accept: application/json
+
+### Ordine inesistente
+GET {{WebServer_HostAddress}}/ordini/999
+Accept: application/json

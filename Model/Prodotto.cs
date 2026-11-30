@@ -57,3 +57,43 @@ public record FiltroProdotti(
 // Risposta del "menu" di navigazione del catalogo
 public record CategoriaMenu(string Slug, string Nome, int Prodotti);
 public record RepartoMenu(string Reparto, int Prodotti, List<CategoriaMenu> Categorie);
+
+/// <summary>Riga richiesta per creare un ordine.</summary>
+public sealed record RigaOrdineInput
+{
+    public required int ProdottoId { get; init; }
+    public required int Quantita { get; init; }
+    public string? Colore { get; init; }
+    public string? Taglia { get; init; }
+}
+
+/// <summary>Payload inviato dal client per creare un ordine.</summary>
+public sealed record OrdineInput
+{
+    public required string NomeCliente { get; init; }
+    public required string Email { get; init; }
+    public required List<RigaOrdineInput> Righe { get; init; }
+    public string? Note { get; init; }
+}
+
+/// <summary>Riga di un ordine restituita dalle API.</summary>
+public sealed record RigaOrdineResponse(
+    int ProdottoId,
+    string Sku,
+    string Nome,
+    string? Colore,
+    string? Taglia,
+    int Quantita,
+    decimal PrezzoUnitario,
+    decimal Subtotale);
+
+/// <summary>Ordine restituito dalle API.</summary>
+public sealed record OrdineResponse(
+    int Id,
+    DateTimeOffset CreatoIl,
+    string NomeCliente,
+    string Email,
+    IReadOnlyList<RigaOrdineResponse> Righe,
+    decimal Totale,
+    string Stato,
+    string? Note);

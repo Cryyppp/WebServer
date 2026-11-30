@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using Microsoft.AspNetCore.Http.HttpResults;
 using NegozioVestiti.Models;
 using NegozioVestiti.Services;
 
@@ -14,6 +15,7 @@ builder.Services.ConfigureHttpJsonOptions(o =>
     o.SerializerOptions.Converters.Add(new JsonStringEnumConverter()));
 
 builder.Services.AddSingleton<ProdottoStore>();
+builder.Services.AddSingleton<OrdineStore>();
 
 var app = builder.Build();
 
@@ -117,6 +119,55 @@ prodotti.MapPut("/{id:int}", (int id, ProdottoInput input, ProdottoStore store) 
 
 prodotti.MapDelete("/{id:int}", (int id, ProdottoStore store) =>
     store.Elimina(id) ? Results.NoContent() : Results.NotFound());
+
+// ---------------------------------------------------------------
+// ORDINI
+// ---------------------------------------------------------------
+var ordini = app.MapGroup("/ordini");
+
+ordini.MapPost("/", async Task<Results<Created<OrdineResponse>, BadRequest<string>, NotFound<string>>> (
+    OrdineInput input, OrdineStore store, CancellationToken cancellationToken) =>
+{
+    var risultato = await store.CreaAsync(input, cancellationToken);
+    if (risultato.Ordine is not null)
+    {
+        var ordine = risultato.Ordine;
+        return TypedResults.Created($"/ordini/{ordine.Id}", ordine);
+    }
+
+    return risultato.ProdottoInesistente
+        ? TypedResults.NotFound(risultato.Errore!)
+        : TypedResults.BadRequest(risultato.Errore!);
+})
+.WithName("CreateOrdine")
+.WithSummary("Crea un nuovo ordine")
+.WithDescription("Crea un ordine verificando i prodotti, i colori, le taglie e le quantita.")
+.Produces<OrdineResponse>(StatusCodes.Status201Created)
+.Produces<string>(StatusCodes.Status400BadRequest)
+.Produces<string>(StatusCodes.Status404NotFound);
+
+ordini.MapGet("/", async Task<Ok<IReadOnlyList<OrdineResponse>>> (
+    OrdineStore store, CancellationToken cancellationToken) =>
+{
+    var tutti = await store.GetTuttiAsync(cancellationToken);
+    return TypedResults.Ok(tutti);
+})
+.WithName("GetOrdini")
+.WithSummary("Elenca gli ordini")
+.Produces<IReadOnlyList<OrdineResponse>>(StatusCodes.Status200OK);
+
+ordini.MapGet("/{id:int}", async Task<Results<Ok<OrdineResponse>, NotFound>> (
+    int id, OrdineStore store, CancellationToken cancellationToken) =>
+{
+    var ordine = await store.GetPerIdAsync(id, cancellationToken);
+    return ordine is null
+        ? TypedResults.NotFound()
+        : TypedResults.Ok(ordine);
+})
+.WithName("GetOrdineById")
+.WithSummary("Restituisce un ordine")
+.Produces<OrdineResponse>(StatusCodes.Status200OK)
+.Produces(StatusCodes.Status404NotFound);
 
 app.Run();
 
