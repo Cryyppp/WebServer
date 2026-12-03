@@ -123,16 +123,32 @@ prodotti.MapPost("/", (ProdottoInput input, ProdottoStore store) =>
     return Results.Created($"/prodotti/{creato.Id}", creato);
 });
 
-prodotti.MapPut("/{id:int}", (int id, ProdottoInput input, ProdottoStore store) =>
+prodotti.MapPut("/{id:int}", Results<Ok<Prodotto>, BadRequest<string>, NotFound> (
+    int id, ProdottoInput input, ProdottoStore store) =>
 {
     var errore = Valida(input);
-    if (errore is not null) return Results.BadRequest(errore);
+    if (errore is not null) return TypedResults.BadRequest(errore);
 
-    return store.Aggiorna(id, input) is { } p ? Results.Ok(p) : Results.NotFound();
-});
+    return store.Aggiorna(id, input) is { } p
+        ? TypedResults.Ok(p)
+        : TypedResults.NotFound();
+})
+.WithName("UpdateProdotto")
+.WithSummary("Aggiorna un prodotto")
+.WithDescription("Sostituisce i dati del prodotto indicato, verificando i campi e la categoria.")
+.Produces<Prodotto>(StatusCodes.Status200OK)
+.Produces<string>(StatusCodes.Status400BadRequest)
+.Produces(StatusCodes.Status404NotFound);
 
-prodotti.MapDelete("/{id:int}", (int id, ProdottoStore store) =>
-    store.Elimina(id) ? Results.NoContent() : Results.NotFound());
+prodotti.MapDelete("/{id:int}", Results<NoContent, NotFound> (int id, ProdottoStore store) =>
+    store.Elimina(id)
+        ? TypedResults.NoContent()
+        : TypedResults.NotFound())
+.WithName("DeleteProdotto")
+.WithSummary("Elimina un prodotto")
+.WithDescription("Elimina il prodotto indicato dal catalogo.")
+.Produces(StatusCodes.Status204NoContent)
+.Produces(StatusCodes.Status404NotFound);
 
 // ---------------------------------------------------------------
 // ORDINI

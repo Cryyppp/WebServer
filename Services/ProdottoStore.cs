@@ -128,6 +128,7 @@ public class ProdottoStore
             if (p is null) return null;
 
             Applica(p, input);
+            p.Sku = GeneraSku(input.Genere, id);
             Salva();
             return p;
         }

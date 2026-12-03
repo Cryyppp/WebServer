@@ -4,6 +4,27 @@
 GET {{WebServer_HostAddress}}/prodotti/
 Accept: application/json
 
+### Aggiorna il prodotto con ID 1
+PUT {{WebServer_HostAddress}}/prodotti/1
+Content-Type: application/json
+
+{
+  "nome": "Abito monopetto in lana fresca aggiornato",
+  "descrizione": "Abito sartoriale aggiornato in lana fresca.",
+  "genere": "Uomo",
+  "reparto": "Abbigliamento",
+  "categoria": "abiti",
+  "collezione": "Lana Fresca",
+  "materiale": "100% lana",
+  "prezzo": 2250,
+  "colori": ["grigio antracite", "blu notte"],
+  "taglie": ["46", "48", "50", "52", "54", "56"],
+  "nuovoArrivo": false
+}
+
+### Elimina il prodotto con ID 16
+DELETE {{WebServer_HostAddress}}/prodotti/16
+
 ### Crea un ordine
 POST {{WebServer_HostAddress}}/ordini/
 Content-Type: application/json
