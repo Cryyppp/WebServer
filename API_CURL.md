@@ -189,7 +189,22 @@ definitivamente dal catalogo salvato. Cambia l'ID dell'esempio se necessario.
 
 ## Ordini
 
-### Creazione
+### Come effettuare un ordine
+
+1. Cerca il prodotto nel catalogo e annota il suo ID.
+2. Controlla le quantità disponibili per colore e taglia:
+
+```bash
+curl -X GET "http://localhost:5294/prodotti/17"
+```
+
+Nel campo `disponibilita` trovi le varianti e le rispettive quantità. Per
+esempio, scegli `colore: "blu"` e `taglia: "48"` solo se la quantità disponibile
+è sufficiente per l'ordine. Se il prodotto ha più colori o taglie, specifica
+entrambi nella riga dell'ordine.
+
+3. Invia l'ordine con `POST /ordini/`. Sostituisci i dati cliente, l'ID del
+prodotto, colore, taglia e quantità con quelli desiderati:
 
 ```bash
 curl -X POST "http://localhost:5294/ordini/" \
@@ -210,10 +225,11 @@ curl -X POST "http://localhost:5294/ordini/" \
 ```
 
 Risultato atteso: `201 Created` con riepilogo dell'ordine, ID assegnato, righe
-e totale. Se una riga non è valida, la risposta è `400 Bad Request`; se il
-prodotto indicato non esiste, `404 Not Found`. Se la variante è esaurita o la
-quantità richiesta supera la disponibilità, la risposta è `409 Conflict`; per
-un prodotto esaurito il messaggio è `attualmente non disponibile`.
+e totale. Le scorte vengono scalate automaticamente. Se una riga non è valida,
+la risposta è `400 Bad Request`; se il prodotto indicato non esiste, la risposta
+è `404 Not Found`. Se la variante è esaurita o la quantità richiesta supera la
+disponibilità, la risposta è `409 Conflict`; per un prodotto esaurito il
+messaggio è `attualmente non disponibile`.
 
 ### Elenco e ricerca per ID
 

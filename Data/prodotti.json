@@ -1,104 +1,93 @@
 [
   {
-    "id": 3,
-    "sku": "UOM-00003",
-    "nome": "Cappotto doppiopetto in cashmere",
-    "descrizione": "Cappotto lungo doppiopetto, tessuto in puro cashmere dalla mano morbidissima.",
+    "id": 1,
+    "sku": "UOM-00001",
+    "nome": "Abito monopetto in lana Super 120s",
+    "descrizione": "Abito sartoriale a due bottoni con fodera traspirante.",
     "genere": "Uomo",
     "reparto": "Abbigliamento",
-    "categoria": "cappotti-e-capispalla",
-    "collezione": "Cashmere",
-    "materiale": "100% cashmere",
-    "prezzo": 4900,
+    "categoria": "abiti",
+    "collezione": "Lana Fresca",
+    "materiale": "100% lana Super 120s",
+    "prezzo": 1590,
     "colori": [
-      "cammello",
-      "grigio"
+      "blu notte",
+      "grigio antracite"
     ],
     "taglie": [
       "46",
       "48",
       "50",
       "52",
-      "54",
-      "56"
+      "54"
     ],
     "disponibilita": [
       {
-        "colore": "cammello",
+        "colore": "blu notte",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "cammello",
+        "colore": "blu notte",
         "taglia": "48",
-        "quantita": 10
+        "quantita": 2
       },
       {
-        "colore": "cammello",
+        "colore": "blu notte",
         "taglia": "50",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "cammello",
+        "colore": "blu notte",
         "taglia": "52",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "cammello",
+        "colore": "blu notte",
         "taglia": "54",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "cammello",
-        "taglia": "56",
-        "quantita": 10
-      },
-      {
-        "colore": "grigio",
+        "colore": "grigio antracite",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "grigio",
+        "colore": "grigio antracite",
         "taglia": "48",
-        "quantita": 10
+        "quantita": 2
       },
       {
-        "colore": "grigio",
+        "colore": "grigio antracite",
         "taglia": "50",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "grigio",
+        "colore": "grigio antracite",
         "taglia": "52",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "grigio",
+        "colore": "grigio antracite",
         "taglia": "54",
-        "quantita": 10
-      },
-      {
-        "colore": "grigio",
-        "taglia": "56",
-        "quantita": 10
+        "quantita": 3
       }
     ],
     "nuovoArrivo": false
   },
   {
-    "id": 5,
-    "sku": "UOM-00005",
-    "nome": "Dolcevita in cashmere e seta",
-    "descrizione": "Maglia a collo alto leggera, in filato misto cashmere e seta.",
+    "id": 2,
+    "sku": "UOM-00002",
+    "nome": "Abito doppiopetto in fresco lana",
+    "descrizione": "Modello doppiopetto dal taglio contemporaneo, adatto alla mezza stagione.",
     "genere": "Uomo",
     "reparto": "Abbigliamento",
-    "categoria": "maglieria",
-    "collezione": "Cashmere",
-    "materiale": "70% cashmere, 30% seta",
-    "prezzo": 1250,
+    "categoria": "abiti",
+    "collezione": "Cerimonia",
+    "materiale": "100% fresco lana",
+    "prezzo": 1890,
     "colori": [
-      "blu notte",
+      "blu",
       "grigio perla"
     ],
     "taglie": [
@@ -106,69 +95,297 @@
       "48",
       "50",
       "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu",
+        "taglia": "46",
+        "quantita": 2
+      },
+      {
+        "colore": "blu",
+        "taglia": "48",
+        "quantita": 6
+      },
+      {
+        "colore": "blu",
+        "taglia": "50",
+        "quantita": 5
+      },
+      {
+        "colore": "blu",
+        "taglia": "52",
+        "quantita": 5
+      },
+      {
+        "colore": "blu",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "46",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "52",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "54",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 3,
+    "sku": "UOM-00003",
+    "nome": "Abito da cerimonia in velluto",
+    "descrizione": "Abito elegante con rever a lancia e pantalone dalla linea affusolata.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "abiti",
+    "collezione": "Cerimonia",
+    "materiale": "Velluto di cotone e lana",
+    "prezzo": 2150,
+    "colori": [
+      "nero",
+      "bordeaux"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
       "54",
       "56"
     ],
     "disponibilita": [
       {
-        "colore": "blu notte",
+        "colore": "nero",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "blu notte",
+        "colore": "nero",
         "taglia": "48",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "blu notte",
+        "colore": "nero",
         "taglia": "50",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "blu notte",
+        "colore": "nero",
         "taglia": "52",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "blu notte",
+        "colore": "nero",
         "taglia": "54",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "blu notte",
+        "colore": "nero",
         "taglia": "56",
-        "quantita": 10
+        "quantita": 2
       },
       {
-        "colore": "grigio perla",
+        "colore": "bordeaux",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "grigio perla",
+        "colore": "bordeaux",
         "taglia": "48",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "grigio perla",
+        "colore": "bordeaux",
         "taglia": "50",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "grigio perla",
+        "colore": "bordeaux",
         "taglia": "52",
-        "quantita": 10
+        "quantita": 2
       },
       {
-        "colore": "grigio perla",
+        "colore": "bordeaux",
         "taglia": "54",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "grigio perla",
+        "colore": "bordeaux",
         "taglia": "56",
-        "quantita": 10
+        "quantita": 2
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 4,
+    "sku": "UOM-00004",
+    "nome": "Blazer destrutturato in lino",
+    "descrizione": "Giacca sfoderata con tasche applicate e rever classico.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "giacche-e-blazer",
+    "collezione": "Lino",
+    "materiale": "100% lino",
+    "prezzo": 1350,
+    "colori": [
+      "sabbia",
+      "blu"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "sabbia",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "48",
+        "quantita": 5
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "54",
+        "quantita": 4
+      },
+      {
+        "colore": "blu",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "blu",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "blu",
+        "taglia": "50",
+        "quantita": 4
+      },
+      {
+        "colore": "blu",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "blu",
+        "taglia": "54",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 5,
+    "sku": "UOM-00005",
+    "nome": "Giacca in tweed spigato",
+    "descrizione": "Giacca morbida in tweed con tasche a toppa e dettagli in suede.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "giacche-e-blazer",
+    "collezione": "Country Tailoring",
+    "materiale": "Tweed di lana",
+    "prezzo": 1650,
+    "colori": [
+      "marrone",
+      "verde bosco"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "marrone",
+        "taglia": "46",
+        "quantita": 5
+      },
+      {
+        "colore": "marrone",
+        "taglia": "48",
+        "quantita": 2
+      },
+      {
+        "colore": "marrone",
+        "taglia": "50",
+        "quantita": 2
+      },
+      {
+        "colore": "marrone",
+        "taglia": "52",
+        "quantita": 5
+      },
+      {
+        "colore": "marrone",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "46",
+        "quantita": 2
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "50",
+        "quantita": 2
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "52",
+        "quantita": 6
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "54",
+        "quantita": 4
       }
     ],
     "nuovoArrivo": false
@@ -176,17 +393,973 @@
   {
     "id": 6,
     "sku": "UOM-00006",
-    "nome": "Pantaloni in flanella di lana",
-    "descrizione": "Pantaloni dritti con doppia pince, in flanella di lana pettinata.",
+    "nome": "Blazer doppiopetto in lana",
+    "descrizione": "Blazer doppiopetto con spalla naturale e bottoni in corno.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "giacche-e-blazer",
+    "collezione": "Essenziali",
+    "materiale": "100% lana vergine",
+    "prezzo": 1780,
+    "colori": [
+      "blu notte",
+      "cammello"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "50",
+        "quantita": 4
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "52",
+        "quantita": 6
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "54",
+        "quantita": 5
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "56",
+        "quantita": 6
+      },
+      {
+        "colore": "cammello",
+        "taglia": "46",
+        "quantita": 2
+      },
+      {
+        "colore": "cammello",
+        "taglia": "48",
+        "quantita": 2
+      },
+      {
+        "colore": "cammello",
+        "taglia": "50",
+        "quantita": 6
+      },
+      {
+        "colore": "cammello",
+        "taglia": "52",
+        "quantita": 2
+      },
+      {
+        "colore": "cammello",
+        "taglia": "54",
+        "quantita": 5
+      },
+      {
+        "colore": "cammello",
+        "taglia": "56",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 7,
+    "sku": "UOM-00007",
+    "nome": "Cappotto lungo in cashmere",
+    "descrizione": "Cappotto sartoriale con chiusura doppiopetto e tasche oblique.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "cappotti-e-capispalla",
+    "collezione": "Cashmere",
+    "materiale": "100% cashmere",
+    "prezzo": 4200,
+    "colori": [
+      "cammello",
+      "antracite"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cammello",
+        "taglia": "46",
+        "quantita": 1
+      },
+      {
+        "colore": "cammello",
+        "taglia": "48",
+        "quantita": 1
+      },
+      {
+        "colore": "cammello",
+        "taglia": "50",
+        "quantita": 1
+      },
+      {
+        "colore": "cammello",
+        "taglia": "52",
+        "quantita": 2
+      },
+      {
+        "colore": "cammello",
+        "taglia": "54",
+        "quantita": 4
+      },
+      {
+        "colore": "antracite",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "antracite",
+        "taglia": "48",
+        "quantita": 2
+      },
+      {
+        "colore": "antracite",
+        "taglia": "50",
+        "quantita": 2
+      },
+      {
+        "colore": "antracite",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "antracite",
+        "taglia": "54",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 8,
+    "sku": "UOM-00008",
+    "nome": "Parka tecnico imbottito",
+    "descrizione": "Parka impermeabile con cappuccio removibile e imbottitura leggera.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "cappotti-e-capispalla",
+    "collezione": "Urban Outdoor",
+    "materiale": "Nylon tecnico e piuma",
+    "prezzo": 1890,
+    "colori": [
+      "verde oliva",
+      "nero"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "verde oliva",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "48",
+        "quantita": 6
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "52",
+        "quantita": 5
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "54",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "48",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "50",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "52",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "54",
+        "quantita": 2
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 9,
+    "sku": "UOM-00009",
+    "nome": "Trench in gabardine di cotone",
+    "descrizione": "Trench con cintura, patta antivento e fodera interna removibile.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "cappotti-e-capispalla",
+    "collezione": "Primavera-Estate",
+    "materiale": "Gabardine di cotone",
+    "prezzo": 1450,
+    "colori": [
+      "beige",
+      "blu notte"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "disponibilita": [
+      {
+        "colore": "beige",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "beige",
+        "taglia": "48",
+        "quantita": 3
+      },
+      {
+        "colore": "beige",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "beige",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "beige",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "beige",
+        "taglia": "56",
+        "quantita": 4
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "48",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "50",
+        "quantita": 6
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "52",
+        "quantita": 2
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "56",
+        "quantita": 2
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 10,
+    "sku": "UOM-00010",
+    "nome": "Camicia Oxford button-down",
+    "descrizione": "Camicia dal taglio regolare con collo button-down e polsino singolo.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "camicie",
+    "collezione": "Essenziali",
+    "materiale": "Oxford 100% cotone",
+    "prezzo": 265,
+    "colori": [
+      "bianco",
+      "azzurro"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "48",
+        "quantita": 8
+      },
+      {
+        "colore": "bianco",
+        "taglia": "50",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "52",
+        "quantita": 8
+      },
+      {
+        "colore": "bianco",
+        "taglia": "54",
+        "quantita": 7
+      },
+      {
+        "colore": "azzurro",
+        "taglia": "46",
+        "quantita": 9
+      },
+      {
+        "colore": "azzurro",
+        "taglia": "48",
+        "quantita": 9
+      },
+      {
+        "colore": "azzurro",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "azzurro",
+        "taglia": "52",
+        "quantita": 8
+      },
+      {
+        "colore": "azzurro",
+        "taglia": "54",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 11,
+    "sku": "UOM-00011",
+    "nome": "Camicia in popeline a righe",
+    "descrizione": "Popeline compatto con righe sottili e colletto semi-francese.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "camicie",
+    "collezione": "Business",
+    "materiale": "Popeline di cotone",
+    "prezzo": 295,
+    "colori": [
+      "bianco e blu",
+      "bianco e grigio"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco e blu",
+        "taglia": "46",
+        "quantita": 8
+      },
+      {
+        "colore": "bianco e blu",
+        "taglia": "48",
+        "quantita": 8
+      },
+      {
+        "colore": "bianco e blu",
+        "taglia": "50",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco e blu",
+        "taglia": "52",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco e blu",
+        "taglia": "54",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco e grigio",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco e grigio",
+        "taglia": "48",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco e grigio",
+        "taglia": "50",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco e grigio",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco e grigio",
+        "taglia": "54",
+        "quantita": 8
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 12,
+    "sku": "UOM-00012",
+    "nome": "Camicia in lino a manica lunga",
+    "descrizione": "Camicia fresca con vestibilità morbida e bottoni in madreperla.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "camicie",
+    "collezione": "Lino",
+    "materiale": "100% lino",
+    "prezzo": 340,
+    "colori": [
+      "bianco",
+      "sabbia"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco",
+        "taglia": "52",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco",
+        "taglia": "56",
+        "quantita": 7
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "48",
+        "quantita": 9
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "50",
+        "quantita": 8
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "52",
+        "quantita": 7
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "56",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 13,
+    "sku": "UOM-00013",
+    "nome": "Girocollo in lambswool",
+    "descrizione": "Maglia leggera a coste fini, lavorata con filato pettinato.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "maglieria",
+    "collezione": "Maglieria",
+    "materiale": "100% lambswool",
+    "prezzo": 420,
+    "colori": [
+      "blu notte",
+      "grigio melange"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "48",
+        "quantita": 5
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "50",
+        "quantita": 5
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "52",
+        "quantita": 8
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "54",
+        "quantita": 4
+      },
+      {
+        "colore": "grigio melange",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio melange",
+        "taglia": "48",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio melange",
+        "taglia": "50",
+        "quantita": 7
+      },
+      {
+        "colore": "grigio melange",
+        "taglia": "52",
+        "quantita": 3
+      },
+      {
+        "colore": "grigio melange",
+        "taglia": "54",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 14,
+    "sku": "UOM-00014",
+    "nome": "Cardigan in cashmere",
+    "descrizione": "Cardigan con bottoni in corno e lavorazione rasata.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "maglieria",
+    "collezione": "Cashmere",
+    "materiale": "100% cashmere",
+    "prezzo": 980,
+    "colori": [
+      "cammello",
+      "blu"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cammello",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "cammello",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "cammello",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "52",
+        "quantita": 9
+      },
+      {
+        "colore": "cammello",
+        "taglia": "54",
+        "quantita": 7
+      },
+      {
+        "colore": "blu",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "blu",
+        "taglia": "48",
+        "quantita": 7
+      },
+      {
+        "colore": "blu",
+        "taglia": "50",
+        "quantita": 5
+      },
+      {
+        "colore": "blu",
+        "taglia": "52",
+        "quantita": 8
+      },
+      {
+        "colore": "blu",
+        "taglia": "54",
+        "quantita": 9
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 15,
+    "sku": "UOM-00015",
+    "nome": "Dolcevita in merino extrafine",
+    "descrizione": "Maglia a collo alto sottile, ideale sotto giacca e cappotto.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "maglieria",
+    "collezione": "Essenziali",
+    "materiale": "100% lana merino",
+    "prezzo": 510,
+    "colori": [
+      "nero",
+      "verde bosco"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "50",
+        "quantita": 8
+      },
+      {
+        "colore": "nero",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "54",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "56",
+        "quantita": 7
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "54",
+        "quantita": 7
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "56",
+        "quantita": 10
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 16,
+    "sku": "UOM-00016",
+    "nome": "Polo in cotone piqué",
+    "descrizione": "Polo a manica corta con colletto classico e spacchetti laterali.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "t-shirt-e-polo",
+    "collezione": "Essenziali",
+    "materiale": "Cotone piqué",
+    "prezzo": 225,
+    "colori": [
+      "bianco",
+      "blu navy"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "50",
+        "quantita": 7
+      },
+      {
+        "colore": "bianco",
+        "taglia": "52",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "54",
+        "quantita": 7
+      },
+      {
+        "colore": "blu navy",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "blu navy",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "blu navy",
+        "taglia": "50",
+        "quantita": 9
+      },
+      {
+        "colore": "blu navy",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "blu navy",
+        "taglia": "54",
+        "quantita": 3
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 17,
+    "sku": "UOM-00017",
+    "nome": "T-shirt in jersey mercerizzato",
+    "descrizione": "T-shirt dal fit regolare con finitura morbida e resistente.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "t-shirt-e-polo",
+    "collezione": "Essenziali",
+    "materiale": "Jersey di cotone mercerizzato",
+    "prezzo": 145,
+    "colori": [
+      "bianco",
+      "nero"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco",
+        "taglia": "48",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "50",
+        "quantita": 7
+      },
+      {
+        "colore": "bianco",
+        "taglia": "52",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco",
+        "taglia": "54",
+        "quantita": 8
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 8
+      },
+      {
+        "colore": "nero",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "52",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "54",
+        "quantita": 10
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 18,
+    "sku": "UOM-00018",
+    "nome": "Pantalone in flanella con pince",
+    "descrizione": "Pantalone sartoriale con pince frontali e fondo rifinito.",
     "genere": "Uomo",
     "reparto": "Abbigliamento",
     "categoria": "pantaloni",
     "collezione": "Lana Fresca",
-    "materiale": "100% lana",
-    "prezzo": 690,
+    "materiale": "Flanella di lana",
+    "prezzo": 480,
     "colori": [
       "grigio medio",
-      "antracite"
+      "blu notte"
     ],
     "taglie": [
       "46",
@@ -200,27 +1373,27 @@
       {
         "colore": "grigio medio",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 8
       },
       {
         "colore": "grigio medio",
         "taglia": "48",
-        "quantita": 10
+        "quantita": 4
       },
       {
         "colore": "grigio medio",
         "taglia": "50",
-        "quantita": 10
+        "quantita": 8
       },
       {
         "colore": "grigio medio",
         "taglia": "52",
-        "quantita": 10
+        "quantita": 9
       },
       {
         "colore": "grigio medio",
         "taglia": "54",
-        "quantita": 10
+        "quantita": 8
       },
       {
         "colore": "grigio medio",
@@ -228,52 +1401,204 @@
         "quantita": 10
       },
       {
-        "colore": "antracite",
+        "colore": "blu notte",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "antracite",
+        "colore": "blu notte",
         "taglia": "48",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "antracite",
+        "colore": "blu notte",
         "taglia": "50",
-        "quantita": 10
+        "quantita": 9
       },
       {
-        "colore": "antracite",
+        "colore": "blu notte",
         "taglia": "52",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "antracite",
+        "colore": "blu notte",
         "taglia": "54",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "antracite",
+        "colore": "blu notte",
         "taglia": "56",
-        "quantita": 10
+        "quantita": 9
       }
     ],
     "nuovoArrivo": false
   },
   {
-    "id": 7,
-    "sku": "UOM-00007",
-    "nome": "Mocassino in suede",
-    "descrizione": "Mocassino foderato in pelle, in suede di vitello con suola in gomma leggera.",
+    "id": 19,
+    "sku": "UOM-00019",
+    "nome": "Chino in cotone stretch",
+    "descrizione": "Chino versatile con tasche oblique e linea slim confortevole.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "pantaloni",
+    "collezione": "Essenziali",
+    "materiale": "Cotone stretch",
+    "prezzo": 265,
+    "colori": [
+      "beige",
+      "blu"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "beige",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "beige",
+        "taglia": "48",
+        "quantita": 6
+      },
+      {
+        "colore": "beige",
+        "taglia": "50",
+        "quantita": 6
+      },
+      {
+        "colore": "beige",
+        "taglia": "52",
+        "quantita": 7
+      },
+      {
+        "colore": "beige",
+        "taglia": "54",
+        "quantita": 5
+      },
+      {
+        "colore": "blu",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "blu",
+        "taglia": "48",
+        "quantita": 5
+      },
+      {
+        "colore": "blu",
+        "taglia": "50",
+        "quantita": 3
+      },
+      {
+        "colore": "blu",
+        "taglia": "52",
+        "quantita": 8
+      },
+      {
+        "colore": "blu",
+        "taglia": "54",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 20,
+    "sku": "UOM-00020",
+    "nome": "Jeans selvedge lavaggio scuro",
+    "descrizione": "Denim rigido giapponese con cimosa e lavaggio indaco profondo.",
+    "genere": "Uomo",
+    "reparto": "Abbigliamento",
+    "categoria": "jeans",
+    "collezione": "Denim Heritage",
+    "materiale": "Denim selvedge 100% cotone",
+    "prezzo": 390,
+    "colori": [
+      "indaco scuro",
+      "blu medio"
+    ],
+    "taglie": [
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "disponibilita": [
+      {
+        "colore": "indaco scuro",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "indaco scuro",
+        "taglia": "48",
+        "quantita": 5
+      },
+      {
+        "colore": "indaco scuro",
+        "taglia": "50",
+        "quantita": 5
+      },
+      {
+        "colore": "indaco scuro",
+        "taglia": "52",
+        "quantita": 6
+      },
+      {
+        "colore": "indaco scuro",
+        "taglia": "54",
+        "quantita": 5
+      },
+      {
+        "colore": "blu medio",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "blu medio",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "blu medio",
+        "taglia": "50",
+        "quantita": 9
+      },
+      {
+        "colore": "blu medio",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "blu medio",
+        "taglia": "54",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 21,
+    "sku": "UOM-00021",
+    "nome": "Sneaker in pelle martellata",
+    "descrizione": "Sneaker bassa con fodera in pelle e suola in gomma naturale.",
     "genere": "Uomo",
     "reparto": "Calzature",
-    "categoria": "mocassini",
-    "collezione": "Pelle e Suede",
-    "materiale": "Suede di vitello",
-    "prezzo": 780,
+    "categoria": "sneakers",
+    "collezione": "Weekend",
+    "materiale": "Pelle di vitello",
+    "prezzo": 480,
     "colori": [
-      "tortora",
-      "marrone"
+      "bianco",
+      "blu"
     ],
     "taglie": [
       "40",
@@ -285,79 +1610,688 @@
     ],
     "disponibilita": [
       {
-        "colore": "tortora",
+        "colore": "bianco",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "tortora",
+        "colore": "bianco",
         "taglia": "41",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "tortora",
+        "colore": "bianco",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "tortora",
+        "colore": "bianco",
         "taglia": "43",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "tortora",
+        "colore": "bianco",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 7
       },
       {
-        "colore": "tortora",
+        "colore": "bianco",
         "taglia": "45",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "marrone",
+        "colore": "blu",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "marrone",
+        "colore": "blu",
         "taglia": "41",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "marrone",
+        "colore": "blu",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "marrone",
+        "colore": "blu",
         "taglia": "43",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "marrone",
+        "colore": "blu",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "marrone",
+        "colore": "blu",
         "taglia": "45",
-        "quantita": 10
+        "quantita": 7
       }
     ],
     "nuovoArrivo": true
   },
   {
-    "id": 8,
-    "sku": "UOM-00008",
-    "nome": "Cravatta in seta jacquard",
-    "descrizione": "Cravatta sette pieghe con micro disegno jacquard, tessuta in Italia.",
+    "id": 22,
+    "sku": "UOM-00022",
+    "nome": "Sneaker running in suede e mesh",
+    "descrizione": "Modello leggero con inserti traspiranti e suola ammortizzata.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "sneakers",
+    "collezione": "Urban Sport",
+    "materiale": "Suede e mesh tecnico",
+    "prezzo": 520,
+    "colori": [
+      "grigio",
+      "verde oliva"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "grigio",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "grigio",
+        "taglia": "41",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio",
+        "taglia": "43",
+        "quantita": 4
+      },
+      {
+        "colore": "grigio",
+        "taglia": "44",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio",
+        "taglia": "45",
+        "quantita": 6
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "43",
+        "quantita": 6
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "44",
+        "quantita": 6
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "45",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 23,
+    "sku": "UOM-00023",
+    "nome": "Mocassino penny in suede",
+    "descrizione": "Mocassino sfoderato con mascherina penny e suola flessibile.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "mocassini",
+    "collezione": "Pelle e Suede",
+    "materiale": "Suede di vitello",
+    "prezzo": 690,
+    "colori": [
+      "marrone",
+      "tortora"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "marrone",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "marrone",
+        "taglia": "41",
+        "quantita": 3
+      },
+      {
+        "colore": "marrone",
+        "taglia": "42",
+        "quantita": 6
+      },
+      {
+        "colore": "marrone",
+        "taglia": "43",
+        "quantita": 2
+      },
+      {
+        "colore": "marrone",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "marrone",
+        "taglia": "45",
+        "quantita": 6
+      },
+      {
+        "colore": "tortora",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "tortora",
+        "taglia": "41",
+        "quantita": 3
+      },
+      {
+        "colore": "tortora",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "tortora",
+        "taglia": "43",
+        "quantita": 5
+      },
+      {
+        "colore": "tortora",
+        "taglia": "44",
+        "quantita": 7
+      },
+      {
+        "colore": "tortora",
+        "taglia": "45",
+        "quantita": 2
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 24,
+    "sku": "UOM-00024",
+    "nome": "Mocassino con nappine in pelle",
+    "descrizione": "Modello classico con nappine, cucitura apron e suola in cuoio.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "mocassini",
+    "collezione": "Classici",
+    "materiale": "Pelle di vitello",
+    "prezzo": 790,
+    "colori": [
+      "testa di moro",
+      "nero"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "testa di moro",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "42",
+        "quantita": 3
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "43",
+        "quantita": 3
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "45",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "43",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "45",
+        "quantita": 3
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 25,
+    "sku": "UOM-00025",
+    "nome": "Oxford cap-toe in vitello",
+    "descrizione": "Stringata formale a cinque occhielli con puntale liscio.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "stringate",
+    "collezione": "Cerimonia",
+    "materiale": "Pelle di vitello",
+    "prezzo": 760,
+    "colori": [
+      "nero",
+      "marrone scuro"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "43",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "45",
+        "quantita": 3
+      },
+      {
+        "colore": "marrone scuro",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "marrone scuro",
+        "taglia": "41",
+        "quantita": 5
+      },
+      {
+        "colore": "marrone scuro",
+        "taglia": "42",
+        "quantita": 4
+      },
+      {
+        "colore": "marrone scuro",
+        "taglia": "43",
+        "quantita": 6
+      },
+      {
+        "colore": "marrone scuro",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "marrone scuro",
+        "taglia": "45",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 26,
+    "sku": "UOM-00026",
+    "nome": "Derby in pelle spazzolata",
+    "descrizione": "Derby versatile con tomaia spazzolata e suola in cuoio.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "stringate",
+    "collezione": "Business",
+    "materiale": "Pelle spazzolata",
+    "prezzo": 820,
+    "colori": [
+      "nero",
+      "bordeaux"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "43",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "45",
+        "quantita": 3
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "41",
+        "quantita": 4
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "42",
+        "quantita": 4
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "43",
+        "quantita": 5
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "45",
+        "quantita": 2
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 27,
+    "sku": "UOM-00027",
+    "nome": "Chelsea boot in suede",
+    "descrizione": "Stivaletto alla caviglia con inserti elastici e suola in gomma.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "stivali",
+    "collezione": "Pelle e Suede",
+    "materiale": "Suede di vitello",
+    "prezzo": 780,
+    "colori": [
+      "cognac",
+      "nero"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cognac",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "cognac",
+        "taglia": "41",
+        "quantita": 3
+      },
+      {
+        "colore": "cognac",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "cognac",
+        "taglia": "43",
+        "quantita": 3
+      },
+      {
+        "colore": "cognac",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "cognac",
+        "taglia": "45",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "43",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "45",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 28,
+    "sku": "UOM-00028",
+    "nome": "Stivaletto stringato in pelle",
+    "descrizione": "Stivaletto robusto con fodera calda e costruzione Blake.",
+    "genere": "Uomo",
+    "reparto": "Calzature",
+    "categoria": "stivali",
+    "collezione": "Autunno-Inverno",
+    "materiale": "Pelle pieno fiore",
+    "prezzo": 990,
+    "colori": [
+      "testa di moro",
+      "nero"
+    ],
+    "taglie": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "disponibilita": [
+      {
+        "colore": "testa di moro",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "43",
+        "quantita": 6
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "testa di moro",
+        "taglia": "45",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "43",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "45",
+        "quantita": 7
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 29,
+    "sku": "UOM-00029",
+    "nome": "Cravatta sette pieghe in seta",
+    "descrizione": "Cravatta artigianale con micro motivo geometrico.",
     "genere": "Uomo",
     "reparto": "Accessori",
     "categoria": "cravatte-e-pochette",
     "collezione": "Seta",
-    "materiale": "100% seta",
-    "prezzo": 220,
+    "materiale": "100% seta jacquard",
+    "prezzo": 240,
     "colori": [
       "blu",
       "bordeaux"
@@ -369,10 +2303,42 @@
       {
         "colore": "blu",
         "taglia": "Unica",
-        "quantita": 10
+        "quantita": 8
       },
       {
         "colore": "bordeaux",
+        "taglia": "Unica",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 30,
+    "sku": "UOM-00030",
+    "nome": "Pochette in seta stampata",
+    "descrizione": "Fazzoletto da taschino con bordo arrotolato a mano.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "cravatte-e-pochette",
+    "collezione": "Cerimonia",
+    "materiale": "100% seta",
+    "prezzo": 115,
+    "colori": [
+      "blu e avorio",
+      "verde e oro"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu e avorio",
+        "taglia": "Unica",
+        "quantita": 8
+      },
+      {
+        "colore": "verde e oro",
         "taglia": "Unica",
         "quantita": 10
       }
@@ -380,18 +2346,274 @@
     "nuovoArrivo": false
   },
   {
-    "id": 9,
-    "sku": "DON-00009",
-    "nome": "Abito midi in seta",
-    "descrizione": "Abito fluido a mezza gamba con scollo a V, in seta pura.",
+    "id": 31,
+    "sku": "UOM-00031",
+    "nome": "Sciarpa in cashmere e seta",
+    "descrizione": "Sciarpa leggera con frange sottili e mano morbida.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "sciarpe-e-foulard",
+    "collezione": "Cashmere",
+    "materiale": "70% cashmere, 30% seta",
+    "prezzo": 490,
+    "colori": [
+      "grigio",
+      "blu notte"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "grigio",
+        "taglia": "Unica",
+        "quantita": 9
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "Unica",
+        "quantita": 6
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 32,
+    "sku": "UOM-00032",
+    "nome": "Foulard in lana stampata",
+    "descrizione": "Foulard quadrato con stampa ispirata ai motivi d'archivio.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "sciarpe-e-foulard",
+    "collezione": "Accessori",
+    "materiale": "Lana e seta",
+    "prezzo": 260,
+    "colori": [
+      "verde bosco",
+      "ruggine"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "verde bosco",
+        "taglia": "Unica",
+        "quantita": 6
+      },
+      {
+        "colore": "ruggine",
+        "taglia": "Unica",
+        "quantita": 11
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 33,
+    "sku": "UOM-00033",
+    "nome": "Cintura reversibile in pelle",
+    "descrizione": "Cintura con fibbia satinata e doppio lato nero e marrone.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "cinture",
+    "collezione": "Pelle",
+    "materiale": "Pelle di vitello",
+    "prezzo": 295,
+    "colori": [
+      "nero",
+      "marrone"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 3
+      },
+      {
+        "colore": "marrone",
+        "taglia": "Unica",
+        "quantita": 7
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 34,
+    "sku": "UOM-00034",
+    "nome": "Cintura intrecciata in suede",
+    "descrizione": "Cintura intrecciata con fibbia brunita e punta in pelle.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "cinture",
+    "collezione": "Pelle e Suede",
+    "materiale": "Suede e pelle",
+    "prezzo": 245,
+    "colori": [
+      "blu",
+      "cognac"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu",
+        "taglia": "Unica",
+        "quantita": 4
+      },
+      {
+        "colore": "cognac",
+        "taglia": "Unica",
+        "quantita": 12
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 35,
+    "sku": "UOM-00035",
+    "nome": "Borsone weekender in pelle",
+    "descrizione": "Borsone da viaggio con tracolla removibile e scomparto interno.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "borse-e-valigeria",
+    "collezione": "Viaggio",
+    "materiale": "Pelle di vitello",
+    "prezzo": 1450,
+    "colori": [
+      "cognac",
+      "nero"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cognac",
+        "taglia": "Unica",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 36,
+    "sku": "UOM-00036",
+    "nome": "Portafoglio verticale in pelle",
+    "descrizione": "Portafoglio sottile con scomparti per carte e banconote.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "piccola-pelletteria",
+    "collezione": "Pelle",
+    "materiale": "Pelle di vitello",
+    "prezzo": 360,
+    "colori": [
+      "nero",
+      "marrone"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 12
+      },
+      {
+        "colore": "marrone",
+        "taglia": "Unica",
+        "quantita": 8
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 37,
+    "sku": "UOM-00037",
+    "nome": "Berretto a coste in cashmere",
+    "descrizione": "Berretto morbido con risvolto e lavorazione a coste.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "cappelli-e-guanti",
+    "collezione": "Cashmere",
+    "materiale": "100% cashmere",
+    "prezzo": 280,
+    "colori": [
+      "grigio",
+      "blu notte"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "grigio",
+        "taglia": "Unica",
+        "quantita": 8
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "Unica",
+        "quantita": 8
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 38,
+    "sku": "UOM-00038",
+    "nome": "Guanti foderati in lana",
+    "descrizione": "Guanti in pelle con fodera calda e polsino in maglia.",
+    "genere": "Uomo",
+    "reparto": "Accessori",
+    "categoria": "cappelli-e-guanti",
+    "collezione": "Autunno-Inverno",
+    "materiale": "Pelle e lana",
+    "prezzo": 320,
+    "colori": [
+      "nero",
+      "marrone"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 6
+      },
+      {
+        "colore": "marrone",
+        "taglia": "Unica",
+        "quantita": 10
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 39,
+    "sku": "DON-00039",
+    "nome": "Abito midi in crêpe di seta",
+    "descrizione": "Abito fluido con scollo a V e cintura sottile in vita.",
     "genere": "Donna",
     "reparto": "Abbigliamento",
     "categoria": "abiti",
-    "collezione": "Seta",
-    "materiale": "100% seta",
-    "prezzo": 2450,
+    "collezione": "Cerimonia",
+    "materiale": "Crêpe 100% seta",
+    "prezzo": 1850,
     "colori": [
-      "avorio",
+      "blu notte",
       "verde salvia"
     ],
     "taglie": [
@@ -403,72 +2625,496 @@
     ],
     "disponibilita": [
       {
+        "colore": "blu notte",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "42",
+        "quantita": 6
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "44",
+        "quantita": 5
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "46",
+        "quantita": 3
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 40,
+    "sku": "DON-00040",
+    "nome": "Abito chemisier in lino",
+    "descrizione": "Chemisier con bottoni in madreperla e cintura coordinata.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "abiti",
+    "collezione": "Lino",
+    "materiale": "100% lino",
+    "prezzo": 920,
+    "colori": [
+      "avorio",
+      "terracotta"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "36",
+      "48"
+    ],
+    "disponibilita": [
+      {
         "colore": "avorio",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 5
       },
       {
         "colore": "avorio",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 3
       },
       {
         "colore": "avorio",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 7
       },
       {
         "colore": "avorio",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 6
       },
       {
         "colore": "avorio",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "verde salvia",
+        "colore": "avorio",
+        "taglia": "36",
+        "quantita": 5
+      },
+      {
+        "colore": "avorio",
+        "taglia": "48",
+        "quantita": 3
+      },
+      {
+        "colore": "terracotta",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "verde salvia",
+        "colore": "terracotta",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "verde salvia",
+        "colore": "terracotta",
         "taglia": "42",
         "quantita": 10
       },
       {
-        "colore": "verde salvia",
+        "colore": "terracotta",
         "taglia": "44",
         "quantita": 10
       },
       {
-        "colore": "verde salvia",
+        "colore": "terracotta",
         "taglia": "46",
+        "quantita": 9
+      },
+      {
+        "colore": "terracotta",
+        "taglia": "36",
+        "quantita": 6
+      },
+      {
+        "colore": "terracotta",
+        "taglia": "48",
         "quantita": 10
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 41,
+    "sku": "DON-00041",
+    "nome": "Abito da sera in velluto",
+    "descrizione": "Abito lungo con linea morbida e scollo drappeggiato.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "abiti",
+    "collezione": "Sera",
+    "materiale": "Velluto di seta",
+    "prezzo": 2350,
+    "colori": [
+      "nero",
+      "bordeaux"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "38",
+        "quantita": 2
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "46",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 42,
+    "sku": "DON-00042",
+    "nome": "Blazer monopetto in lana stretch",
+    "descrizione": "Blazer dalla linea asciutta con fodera leggera e rever classico.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "giacche-e-blazer",
+    "collezione": "Tailoring",
+    "materiale": "Lana stretch",
+    "prezzo": 1290,
+    "colori": [
+      "nero",
+      "blu notte"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 2
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "42",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "44",
+        "quantita": 6
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 3
       }
     ],
     "nuovoArrivo": true
   },
   {
-    "id": 10,
-    "sku": "DON-00010",
-    "nome": "Cappotto in cashmere con cintura",
-    "descrizione": "Cappotto avvolgente con cintura in vita, in cashmere double-face.",
+    "id": 43,
+    "sku": "DON-00043",
+    "nome": "Giacca corta in tweed",
+    "descrizione": "Giacca cropped con bordi rifiniti e bottoni gioiello.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "giacche-e-blazer",
+    "collezione": "Tweed",
+    "materiale": "Tweed di lana e cotone",
+    "prezzo": 1580,
+    "colori": [
+      "avorio",
+      "rosa cipria"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "avorio",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "avorio",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "avorio",
+        "taglia": "42",
+        "quantita": 6
+      },
+      {
+        "colore": "avorio",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "avorio",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "46",
+        "quantita": 3
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 44,
+    "sku": "DON-00044",
+    "nome": "Blazer doppiopetto in lino",
+    "descrizione": "Blazer estivo con spalla morbida e tasche applicate.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "giacche-e-blazer",
+    "collezione": "Lino",
+    "materiale": "Lino e cotone",
+    "prezzo": 1180,
+    "colori": [
+      "sabbia",
+      "blu"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "36",
+      "48"
+    ],
+    "disponibilita": [
+      {
+        "colore": "sabbia",
+        "taglia": "38",
+        "quantita": 8
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "40",
+        "quantita": 6
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "46",
+        "quantita": 4
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "36",
+        "quantita": 3
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "48",
+        "quantita": 3
+      },
+      {
+        "colore": "blu",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "blu",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "blu",
+        "taglia": "42",
+        "quantita": 7
+      },
+      {
+        "colore": "blu",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "blu",
+        "taglia": "46",
+        "quantita": 9
+      },
+      {
+        "colore": "blu",
+        "taglia": "36",
+        "quantita": 6
+      },
+      {
+        "colore": "blu",
+        "taglia": "48",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 45,
+    "sku": "DON-00045",
+    "nome": "Cappotto avvolgente in cashmere",
+    "descrizione": "Cappotto double-face con cintura e revers ampio.",
     "genere": "Donna",
     "reparto": "Abbigliamento",
     "categoria": "cappotti-e-capispalla",
     "collezione": "Cashmere",
     "materiale": "100% cashmere",
-    "prezzo": 5200,
+    "prezzo": 3950,
     "colori": [
       "cammello",
-      "grigio chiaro"
+      "grigio perla"
     ],
     "taglie": [
       "38",
@@ -481,70 +3127,146 @@
       {
         "colore": "cammello",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 2
       },
       {
         "colore": "cammello",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 3
       },
       {
         "colore": "cammello",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 2
       },
       {
         "colore": "cammello",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 4
       },
       {
         "colore": "cammello",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 1
       },
       {
-        "colore": "grigio chiaro",
+        "colore": "grigio perla",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 2
       },
       {
-        "colore": "grigio chiaro",
+        "colore": "grigio perla",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 1
       },
       {
-        "colore": "grigio chiaro",
+        "colore": "grigio perla",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 1
       },
       {
-        "colore": "grigio chiaro",
+        "colore": "grigio perla",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "grigio chiaro",
+        "colore": "grigio perla",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 2
       }
     ],
     "nuovoArrivo": false
   },
   {
-    "id": 11,
-    "sku": "DON-00011",
-    "nome": "Blusa in seta lavata",
-    "descrizione": "Blusa morbida con maniche ampie, in seta lavata dalla mano setosa.",
+    "id": 46,
+    "sku": "DON-00046",
+    "nome": "Trench doppiopetto idrorepellente",
+    "descrizione": "Trench con cintura, mantellina posteriore e fodera removibile.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "cappotti-e-capispalla",
+    "collezione": "Primavera-Estate",
+    "materiale": "Gabardine idrorepellente",
+    "prezzo": 1690,
+    "colori": [
+      "beige",
+      "blu notte"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "beige",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "beige",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "beige",
+        "taglia": "42",
+        "quantita": 2
+      },
+      {
+        "colore": "beige",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "beige",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "42",
+        "quantita": 4
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "44",
+        "quantita": 2
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 2
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 47,
+    "sku": "DON-00047",
+    "nome": "Blusa in crêpe de chine",
+    "descrizione": "Blusa con maniche morbide e bottoni rivestiti.",
     "genere": "Donna",
     "reparto": "Abbigliamento",
     "categoria": "camicie-e-bluse",
     "collezione": "Seta",
-    "materiale": "100% seta",
-    "prezzo": 890,
+    "materiale": "Crêpe de chine 100% seta",
+    "prezzo": 690,
     "colori": [
-      "bianco",
-      "cipria"
+      "avorio",
+      "nero"
     ],
     "taglie": [
       "38",
@@ -555,69 +3277,243 @@
     ],
     "disponibilita": [
       {
-        "colore": "bianco",
+        "colore": "avorio",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "bianco",
+        "colore": "avorio",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 7
       },
       {
-        "colore": "bianco",
+        "colore": "avorio",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "bianco",
+        "colore": "avorio",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "bianco",
+        "colore": "avorio",
         "taglia": "46",
         "quantita": 10
       },
       {
-        "colore": "cipria",
+        "colore": "nero",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 9
       },
       {
-        "colore": "cipria",
+        "colore": "nero",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "cipria",
+        "colore": "nero",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "cipria",
+        "colore": "nero",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "cipria",
+        "colore": "nero",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 3
       }
     ],
     "nuovoArrivo": false
   },
   {
-    "id": 12,
-    "sku": "DON-00012",
+    "id": 48,
+    "sku": "DON-00048",
+    "nome": "Camicia in popeline con pieghe",
+    "descrizione": "Camicia dal taglio pulito con pieghe sul carré posteriore.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "camicie-e-bluse",
+    "collezione": "Essenziali",
+    "materiale": "Popeline di cotone",
+    "prezzo": 390,
+    "colori": [
+      "bianco",
+      "azzurro pallido"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "36",
+      "48"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "40",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "42",
+        "quantita": 7
+      },
+      {
+        "colore": "bianco",
+        "taglia": "44",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "36",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "48",
+        "quantita": 5
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "44",
+        "quantita": 5
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "36",
+        "quantita": 3
+      },
+      {
+        "colore": "azzurro pallido",
+        "taglia": "48",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 49,
+    "sku": "DON-00049",
+    "nome": "Blusa in lino con scollo a V",
+    "descrizione": "Blusa fresca con manica tre quarti e linea rilassata.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "camicie-e-bluse",
+    "collezione": "Lino",
+    "materiale": "100% lino",
+    "prezzo": 460,
+    "colori": [
+      "sabbia",
+      "verde salvia"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "sabbia",
+        "taglia": "38",
+        "quantita": 9
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "44",
+        "quantita": 7
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "46",
+        "quantita": 6
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 50,
+    "sku": "DON-00050",
     "nome": "Cardigan in baby cashmere",
-    "descrizione": "Cardigan a trecce con bottoni in madreperla, in baby cashmere.",
+    "descrizione": "Cardigan leggero con bottoni in madreperla e finitura a coste.",
     "genere": "Donna",
     "reparto": "Abbigliamento",
     "categoria": "maglieria",
     "collezione": "Cashmere",
     "materiale": "100% baby cashmere",
-    "prezzo": 1450,
+    "prezzo": 1180,
     "colori": [
       "beige",
       "rosa antico"
@@ -633,22 +3529,22 @@
       {
         "colore": "beige",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 8
       },
       {
         "colore": "beige",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 6
       },
       {
         "colore": "beige",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 5
       },
       {
         "colore": "beige",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 3
       },
       {
         "colore": "beige",
@@ -658,17 +3554,17 @@
       {
         "colore": "rosa antico",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 3
       },
       {
         "colore": "rosa antico",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 3
       },
       {
         "colore": "rosa antico",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 8
       },
       {
         "colore": "rosa antico",
@@ -684,19 +3580,19 @@
     "nuovoArrivo": false
   },
   {
-    "id": 13,
-    "sku": "DON-00013",
-    "nome": "Pantaloni palazzo in lino",
-    "descrizione": "Pantaloni a gamba larga e vita alta, in lino leggero.",
+    "id": 51,
+    "sku": "DON-00051",
+    "nome": "Maglia girocollo in merino",
+    "descrizione": "Maglia sottile con polsini rifiniti e vestibilità regolare.",
     "genere": "Donna",
     "reparto": "Abbigliamento",
-    "categoria": "pantaloni",
-    "collezione": "Lino",
-    "materiale": "100% lino",
-    "prezzo": 720,
+    "categoria": "maglieria",
+    "collezione": "Essenziali",
+    "materiale": "Lana merino extrafine",
+    "prezzo": 480,
     "colori": [
-      "sabbia",
-      "bianco"
+      "grigio melange",
+      "blu notte"
     ],
     "taglie": [
       "38",
@@ -707,52 +3603,52 @@
     ],
     "disponibilita": [
       {
-        "colore": "sabbia",
+        "colore": "grigio melange",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "sabbia",
+        "colore": "grigio melange",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "sabbia",
+        "colore": "grigio melange",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "sabbia",
+        "colore": "grigio melange",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "sabbia",
+        "colore": "grigio melange",
         "taglia": "46",
-        "quantita": 10
+        "quantita": 4
       },
       {
-        "colore": "bianco",
+        "colore": "blu notte",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 5
       },
       {
-        "colore": "bianco",
+        "colore": "blu notte",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 6
       },
       {
-        "colore": "bianco",
+        "colore": "blu notte",
         "taglia": "42",
-        "quantita": 10
+        "quantita": 9
       },
       {
-        "colore": "bianco",
+        "colore": "blu notte",
         "taglia": "44",
-        "quantita": 10
+        "quantita": 3
       },
       {
-        "colore": "bianco",
+        "colore": "blu notte",
         "taglia": "46",
         "quantita": 10
       }
@@ -760,16 +3656,766 @@
     "nuovoArrivo": false
   },
   {
-    "id": 14,
-    "sku": "DON-00014",
-    "nome": "Ballerina in nappa",
-    "descrizione": "Ballerina in pelle nappa morbida con suola in cuoio.",
+    "id": 52,
+    "sku": "DON-00052",
+    "nome": "Dolcevita in cashmere e seta",
+    "descrizione": "Maglia morbida dal collo alto con lavorazione fine.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "maglieria",
+    "collezione": "Cashmere",
+    "materiale": "70% cashmere, 30% seta",
+    "prezzo": 890,
+    "colori": [
+      "cammello",
+      "avorio"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "36",
+      "48"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cammello",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "42",
+        "quantita": 8
+      },
+      {
+        "colore": "cammello",
+        "taglia": "44",
+        "quantita": 6
+      },
+      {
+        "colore": "cammello",
+        "taglia": "46",
+        "quantita": 7
+      },
+      {
+        "colore": "cammello",
+        "taglia": "36",
+        "quantita": 8
+      },
+      {
+        "colore": "cammello",
+        "taglia": "48",
+        "quantita": 6
+      },
+      {
+        "colore": "avorio",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "avorio",
+        "taglia": "40",
+        "quantita": 6
+      },
+      {
+        "colore": "avorio",
+        "taglia": "42",
+        "quantita": 3
+      },
+      {
+        "colore": "avorio",
+        "taglia": "44",
+        "quantita": 5
+      },
+      {
+        "colore": "avorio",
+        "taglia": "46",
+        "quantita": 7
+      },
+      {
+        "colore": "avorio",
+        "taglia": "36",
+        "quantita": 8
+      },
+      {
+        "colore": "avorio",
+        "taglia": "48",
+        "quantita": 8
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 53,
+    "sku": "DON-00053",
+    "nome": "Gonna midi plissettata",
+    "descrizione": "Gonna plissettata con vita elasticizzata e linea fluida.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "gonne",
+    "collezione": "Cerimonia",
+    "materiale": "Georgette di poliestere riciclato",
+    "prezzo": 520,
+    "colori": [
+      "nero",
+      "verde bosco"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 8
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "40",
+        "quantita": 6
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "verde bosco",
+        "taglia": "46",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 54,
+    "sku": "DON-00054",
+    "nome": "Gonna a matita in lana",
+    "descrizione": "Gonna sartoriale con spacco posteriore e chiusura invisibile.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "gonne",
+    "collezione": "Tailoring",
+    "materiale": "Lana e viscosa",
+    "prezzo": 610,
+    "colori": [
+      "grigio antracite",
+      "blu notte"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "grigio antracite",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio antracite",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio antracite",
+        "taglia": "42",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio antracite",
+        "taglia": "44",
+        "quantita": 8
+      },
+      {
+        "colore": "grigio antracite",
+        "taglia": "46",
+        "quantita": 9
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "38",
+        "quantita": 8
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "44",
+        "quantita": 7
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 8
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 55,
+    "sku": "DON-00055",
+    "nome": "Pantalone palazzo in lana",
+    "descrizione": "Pantalone a vita alta con gamba ampia e piega stirata.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "pantaloni",
+    "collezione": "Tailoring",
+    "materiale": "Lana stretch",
+    "prezzo": 680,
+    "colori": [
+      "nero",
+      "grigio"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio",
+        "taglia": "38",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio",
+        "taglia": "40",
+        "quantita": 4
+      },
+      {
+        "colore": "grigio",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio",
+        "taglia": "44",
+        "quantita": 3
+      },
+      {
+        "colore": "grigio",
+        "taglia": "46",
+        "quantita": 9
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 56,
+    "sku": "DON-00056",
+    "nome": "Pantalone cropped in lino",
+    "descrizione": "Pantalone alla caviglia con vita alta e tasche laterali.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "pantaloni",
+    "collezione": "Lino",
+    "materiale": "Lino e cotone",
+    "prezzo": 490,
+    "colori": [
+      "sabbia",
+      "bianco"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "36",
+      "48"
+    ],
+    "disponibilita": [
+      {
+        "colore": "sabbia",
+        "taglia": "38",
+        "quantita": 7
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "42",
+        "quantita": 3
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "46",
+        "quantita": 5
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "36",
+        "quantita": 9
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "48",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco",
+        "taglia": "38",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "44",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco",
+        "taglia": "36",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco",
+        "taglia": "48",
+        "quantita": 9
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 57,
+    "sku": "DON-00057",
+    "nome": "Top in seta con spalline sottili",
+    "descrizione": "Top essenziale con scollo morbido e finitura lucida.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "t-shirt-e-top",
+    "collezione": "Seta",
+    "materiale": "Raso 100% seta",
+    "prezzo": 380,
+    "colori": [
+      "avorio",
+      "nero"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "avorio",
+        "taglia": "38",
+        "quantita": 5
+      },
+      {
+        "colore": "avorio",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "avorio",
+        "taglia": "42",
+        "quantita": 7
+      },
+      {
+        "colore": "avorio",
+        "taglia": "44",
+        "quantita": 8
+      },
+      {
+        "colore": "avorio",
+        "taglia": "46",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 9
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "42",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "44",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "46",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 58,
+    "sku": "DON-00058",
+    "nome": "T-shirt in cotone Supima",
+    "descrizione": "T-shirt dalla mano compatta con collo rifinito a costine.",
+    "genere": "Donna",
+    "reparto": "Abbigliamento",
+    "categoria": "t-shirt-e-top",
+    "collezione": "Essenziali",
+    "materiale": "Cotone Supima",
+    "prezzo": 145,
+    "colori": [
+      "bianco",
+      "rosa cipria"
+    ],
+    "taglie": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 8
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "38",
+        "quantita": 8
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "40",
+        "quantita": 8
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "42",
+        "quantita": 5
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "44",
+        "quantita": 4
+      },
+      {
+        "colore": "rosa cipria",
+        "taglia": "46",
+        "quantita": 9
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 59,
+    "sku": "DON-00059",
+    "nome": "Sneaker in pelle e suede",
+    "descrizione": "Sneaker bassa con dettagli in suede e suola in gomma leggera.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "sneakers",
+    "collezione": "Weekend",
+    "materiale": "Pelle di vitello e suede",
+    "prezzo": 450,
+    "colori": [
+      "bianco",
+      "sabbia"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "36",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco",
+        "taglia": "37",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "38",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco",
+        "taglia": "39",
+        "quantita": 3
+      },
+      {
+        "colore": "bianco",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "bianco",
+        "taglia": "41",
+        "quantita": 5
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "36",
+        "quantita": 6
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "37",
+        "quantita": 7
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "38",
+        "quantita": 2
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "39",
+        "quantita": 2
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "41",
+        "quantita": 7
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 60,
+    "sku": "DON-00060",
+    "nome": "Sneaker con inserti metallizzati",
+    "descrizione": "Modello sportivo con inserti laminati e soletta anatomica.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "sneakers",
+    "collezione": "Urban Sport",
+    "materiale": "Pelle e materiale laminato",
+    "prezzo": 490,
+    "colori": [
+      "bianco e oro",
+      "grigio argento"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "bianco e oro",
+        "taglia": "36",
+        "quantita": 4
+      },
+      {
+        "colore": "bianco e oro",
+        "taglia": "37",
+        "quantita": 7
+      },
+      {
+        "colore": "bianco e oro",
+        "taglia": "38",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco e oro",
+        "taglia": "39",
+        "quantita": 6
+      },
+      {
+        "colore": "bianco e oro",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "bianco e oro",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio argento",
+        "taglia": "36",
+        "quantita": 2
+      },
+      {
+        "colore": "grigio argento",
+        "taglia": "37",
+        "quantita": 5
+      },
+      {
+        "colore": "grigio argento",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio argento",
+        "taglia": "39",
+        "quantita": 6
+      },
+      {
+        "colore": "grigio argento",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "grigio argento",
+        "taglia": "41",
+        "quantita": 3
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 61,
+    "sku": "DON-00061",
+    "nome": "Ballerina a punta in nappa",
+    "descrizione": "Ballerina morbida con fiocco discreto e suola in cuoio.",
     "genere": "Donna",
     "reparto": "Calzature",
     "categoria": "mocassini-e-ballerine",
-    "collezione": "Pelle e Suede",
-    "materiale": "Pelle nappa",
-    "prezzo": 590,
+    "collezione": "Pelle",
+    "materiale": "Nappa di vitello",
+    "prezzo": 390,
     "colori": [
       "nero",
       "cipria"
@@ -786,77 +4432,512 @@
       {
         "colore": "nero",
         "taglia": "36",
-        "quantita": 10
+        "quantita": 6
       },
       {
         "colore": "nero",
         "taglia": "37",
-        "quantita": 10
+        "quantita": 7
       },
       {
         "colore": "nero",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 3
       },
       {
         "colore": "nero",
         "taglia": "39",
-        "quantita": 10
+        "quantita": 2
       },
       {
         "colore": "nero",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 7
       },
       {
         "colore": "nero",
         "taglia": "41",
-        "quantita": 10
+        "quantita": 4
       },
       {
         "colore": "cipria",
         "taglia": "36",
-        "quantita": 10
+        "quantita": 6
       },
       {
         "colore": "cipria",
         "taglia": "37",
-        "quantita": 10
+        "quantita": 6
       },
       {
         "colore": "cipria",
         "taglia": "38",
-        "quantita": 10
+        "quantita": 4
       },
       {
         "colore": "cipria",
         "taglia": "39",
-        "quantita": 10
+        "quantita": 2
       },
       {
         "colore": "cipria",
         "taglia": "40",
-        "quantita": 10
+        "quantita": 7
       },
       {
         "colore": "cipria",
         "taglia": "41",
-        "quantita": 10
+        "quantita": 7
       }
     ],
     "nuovoArrivo": false
   },
   {
-    "id": 15,
-    "sku": "DON-00015",
-    "nome": "Borsa a mano in pelle",
-    "descrizione": "Borsa strutturata con manico rigido, in pelle di vitello a grana fine.",
+    "id": 62,
+    "sku": "DON-00062",
+    "nome": "Mocassino con morsetto",
+    "descrizione": "Mocassino classico con morsetto metallico e tacco basso.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "mocassini-e-ballerine",
+    "collezione": "Classici",
+    "materiale": "Pelle di vitello",
+    "prezzo": 590,
+    "colori": [
+      "cognac",
+      "nero"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cognac",
+        "taglia": "36",
+        "quantita": 6
+      },
+      {
+        "colore": "cognac",
+        "taglia": "37",
+        "quantita": 3
+      },
+      {
+        "colore": "cognac",
+        "taglia": "38",
+        "quantita": 7
+      },
+      {
+        "colore": "cognac",
+        "taglia": "39",
+        "quantita": 7
+      },
+      {
+        "colore": "cognac",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "cognac",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "36",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "37",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "39",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 5
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 63,
+    "sku": "DON-00063",
+    "nome": "Sandalo in nappa con cinturino",
+    "descrizione": "Sandalo elegante con cinturino alla caviglia e tacco medio.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "sandali",
+    "collezione": "Primavera-Estate",
+    "materiale": "Nappa di vitello",
+    "prezzo": 520,
+    "colori": [
+      "nero",
+      "cuoio"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "36",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "37",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "39",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "cuoio",
+        "taglia": "36",
+        "quantita": 7
+      },
+      {
+        "colore": "cuoio",
+        "taglia": "37",
+        "quantita": 6
+      },
+      {
+        "colore": "cuoio",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "cuoio",
+        "taglia": "39",
+        "quantita": 3
+      },
+      {
+        "colore": "cuoio",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "cuoio",
+        "taglia": "41",
+        "quantita": 7
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 64,
+    "sku": "DON-00064",
+    "nome": "Sandalo flat intrecciato",
+    "descrizione": "Sandalo basso con fasce intrecciate e soletta imbottita.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "sandali",
+    "collezione": "Vacanze",
+    "materiale": "Pelle intrecciata",
+    "prezzo": 420,
+    "colori": [
+      "naturale",
+      "oro chiaro"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "naturale",
+        "taglia": "36",
+        "quantita": 2
+      },
+      {
+        "colore": "naturale",
+        "taglia": "37",
+        "quantita": 4
+      },
+      {
+        "colore": "naturale",
+        "taglia": "38",
+        "quantita": 7
+      },
+      {
+        "colore": "naturale",
+        "taglia": "39",
+        "quantita": 3
+      },
+      {
+        "colore": "naturale",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "naturale",
+        "taglia": "41",
+        "quantita": 5
+      },
+      {
+        "colore": "oro chiaro",
+        "taglia": "36",
+        "quantita": 3
+      },
+      {
+        "colore": "oro chiaro",
+        "taglia": "37",
+        "quantita": 3
+      },
+      {
+        "colore": "oro chiaro",
+        "taglia": "38",
+        "quantita": 7
+      },
+      {
+        "colore": "oro chiaro",
+        "taglia": "39",
+        "quantita": 4
+      },
+      {
+        "colore": "oro chiaro",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "oro chiaro",
+        "taglia": "41",
+        "quantita": 6
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 65,
+    "sku": "DON-00065",
+    "nome": "Stivale alto in suede",
+    "descrizione": "Stivale al ginocchio con gambale morbido e tacco stabile.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "stivali",
+    "collezione": "Autunno-Inverno",
+    "materiale": "Suede di vitello",
+    "prezzo": 980,
+    "colori": [
+      "cognac",
+      "nero"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cognac",
+        "taglia": "36",
+        "quantita": 3
+      },
+      {
+        "colore": "cognac",
+        "taglia": "37",
+        "quantita": 5
+      },
+      {
+        "colore": "cognac",
+        "taglia": "38",
+        "quantita": 2
+      },
+      {
+        "colore": "cognac",
+        "taglia": "39",
+        "quantita": 6
+      },
+      {
+        "colore": "cognac",
+        "taglia": "40",
+        "quantita": 2
+      },
+      {
+        "colore": "cognac",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "36",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "37",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "39",
+        "quantita": 4
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 5
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 7
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 66,
+    "sku": "DON-00066",
+    "nome": "Stivaletto Chelsea in pelle",
+    "descrizione": "Stivaletto con inserti elastici e suola carrarmato leggera.",
+    "genere": "Donna",
+    "reparto": "Calzature",
+    "categoria": "stivali",
+    "collezione": "Essenziali",
+    "materiale": "Pelle pieno fiore",
+    "prezzo": 690,
+    "colori": [
+      "nero",
+      "marrone"
+    ],
+    "taglie": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "36",
+        "quantita": 2
+      },
+      {
+        "colore": "nero",
+        "taglia": "37",
+        "quantita": 7
+      },
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "39",
+        "quantita": 6
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 3
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 6
+      },
+      {
+        "colore": "marrone",
+        "taglia": "36",
+        "quantita": 3
+      },
+      {
+        "colore": "marrone",
+        "taglia": "37",
+        "quantita": 7
+      },
+      {
+        "colore": "marrone",
+        "taglia": "38",
+        "quantita": 4
+      },
+      {
+        "colore": "marrone",
+        "taglia": "39",
+        "quantita": 6
+      },
+      {
+        "colore": "marrone",
+        "taglia": "40",
+        "quantita": 7
+      },
+      {
+        "colore": "marrone",
+        "taglia": "41",
+        "quantita": 6
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 67,
+    "sku": "DON-00067",
+    "nome": "Borsa a mano in pelle martellata",
+    "descrizione": "Borsa strutturata con tracolla removibile e tasca interna.",
     "genere": "Donna",
     "reparto": "Accessori",
     "categoria": "borse",
-    "collezione": "Pelle e Suede",
+    "collezione": "Pelle",
     "materiale": "Pelle di vitello",
-    "prezzo": 2900,
+    "prezzo": 1680,
     "colori": [
       "cognac",
       "nero"
@@ -868,7 +4949,199 @@
       {
         "colore": "cognac",
         "taglia": "Unica",
-        "quantita": 10
+        "quantita": 9
+      },
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 12
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 68,
+    "sku": "DON-00068",
+    "nome": "Borsa a spalla in suede",
+    "descrizione": "Borsa morbida con chiusura magnetica e tracolla regolabile.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "borse",
+    "collezione": "Pelle e Suede",
+    "materiale": "Suede di vitello",
+    "prezzo": 1190,
+    "colori": [
+      "marrone",
+      "verde oliva"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "marrone",
+        "taglia": "Unica",
+        "quantita": 11
+      },
+      {
+        "colore": "verde oliva",
+        "taglia": "Unica",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 69,
+    "sku": "DON-00069",
+    "nome": "Sciarpa ampia in cashmere",
+    "descrizione": "Sciarpa avvolgente con frange sottili e bordi rifiniti.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "sciarpe-e-foulard",
+    "collezione": "Cashmere",
+    "materiale": "100% cashmere",
+    "prezzo": 520,
+    "colori": [
+      "grigio perla",
+      "rosa antico"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "grigio perla",
+        "taglia": "Unica",
+        "quantita": 3
+      },
+      {
+        "colore": "rosa antico",
+        "taglia": "Unica",
+        "quantita": 4
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 70,
+    "sku": "DON-00070",
+    "nome": "Foulard floreale in seta",
+    "descrizione": "Foulard quadrato con stampa floreale e bordo arrotolato a mano.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "sciarpe-e-foulard",
+    "collezione": "Seta",
+    "materiale": "100% seta twill",
+    "prezzo": 280,
+    "colori": [
+      "blu e avorio",
+      "corallo e sabbia"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu e avorio",
+        "taglia": "Unica",
+        "quantita": 7
+      },
+      {
+        "colore": "corallo e sabbia",
+        "taglia": "Unica",
+        "quantita": 11
+      }
+    ],
+    "nuovoArrivo": true
+  },
+  {
+    "id": 71,
+    "sku": "DON-00071",
+    "nome": "Cintura sottile con fibbia dorata",
+    "descrizione": "Cintura in pelle liscia con fibbia finitura oro chiaro.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "cinture",
+    "collezione": "Pelle",
+    "materiale": "Pelle di vitello",
+    "prezzo": 230,
+    "colori": [
+      "nero",
+      "cognac"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 11
+      },
+      {
+        "colore": "cognac",
+        "taglia": "Unica",
+        "quantita": 11
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 72,
+    "sku": "DON-00072",
+    "nome": "Cintura intrecciata in pelle",
+    "descrizione": "Accessorio versatile con fibbia ovale e lavorazione intrecciata.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "cinture",
+    "collezione": "Accessori",
+    "materiale": "Pelle intrecciata",
+    "prezzo": 265,
+    "colori": [
+      "marrone",
+      "avorio"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "marrone",
+        "taglia": "Unica",
+        "quantita": 8
+      },
+      {
+        "colore": "avorio",
+        "taglia": "Unica",
+        "quantita": 11
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 73,
+    "sku": "DON-00073",
+    "nome": "Portacarte con zip in pelle",
+    "descrizione": "Portacarte compatto con tasca centrale e sei scomparti.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "piccola-pelletteria",
+    "collezione": "Pelle",
+    "materiale": "Pelle di vitello",
+    "prezzo": 245,
+    "colori": [
+      "rosso rubino",
+      "nero"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "rosso rubino",
+        "taglia": "Unica",
+        "quantita": 4
       },
       {
         "colore": "nero",
@@ -876,22 +5149,54 @@
         "quantita": 10
       }
     ],
-    "nuovoArrivo": true
+    "nuovoArrivo": false
   },
   {
-    "id": 16,
-    "sku": "DON-00016",
-    "nome": "Sciarpa in cashmere e seta",
-    "descrizione": "Sciarpa ampia e leggera, in filato misto cashmere e seta con frange.",
+    "id": 74,
+    "sku": "DON-00074",
+    "nome": "Portafoglio continental",
+    "descrizione": "Portafoglio con chiusura a bottone, tasche per carte e portamonete.",
     "genere": "Donna",
     "reparto": "Accessori",
-    "categoria": "sciarpe-e-foulard",
+    "categoria": "piccola-pelletteria",
+    "collezione": "Pelle",
+    "materiale": "Pelle di vitello",
+    "prezzo": 390,
+    "colori": [
+      "cognac",
+      "blu notte"
+    ],
+    "taglie": [
+      "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cognac",
+        "taglia": "Unica",
+        "quantita": 3
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "Unica",
+        "quantita": 6
+      }
+    ],
+    "nuovoArrivo": false
+  },
+  {
+    "id": 75,
+    "sku": "DON-00075",
+    "nome": "Berretto in cashmere a coste",
+    "descrizione": "Berretto morbido con risvolto e lavorazione a coste fini.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "cappelli-e-guanti",
     "collezione": "Cashmere",
-    "materiale": "70% cashmere, 30% seta",
-    "prezzo": 450,
+    "materiale": "100% cashmere",
+    "prezzo": 270,
     "colori": [
       "grigio",
-      "blu"
+      "cammello"
     ],
     "taglie": [
       "Unica"
@@ -903,49 +5208,43 @@
         "quantita": 10
       },
       {
-        "colore": "blu",
+        "colore": "cammello",
         "taglia": "Unica",
-        "quantita": 10
+        "quantita": 5
       }
     ],
     "nuovoArrivo": false
   },
   {
-    "id": 17,
-    "sku": "UOM-00017",
-    "nome": "Giacca in lana",
-    "descrizione": "Giacca leggera in lana",
-    "genere": "Uomo",
-    "reparto": "Abbigliamento",
-    "categoria": "giacche-e-blazer",
-    "collezione": "Lana",
-    "materiale": "100% lana",
-    "prezzo": 990,
+    "id": 76,
+    "sku": "DON-00076",
+    "nome": "Guanti in nappa con fodera in seta",
+    "descrizione": "Guanti eleganti con impunture tono su tono e fodera leggera.",
+    "genere": "Donna",
+    "reparto": "Accessori",
+    "categoria": "cappelli-e-guanti",
+    "collezione": "Accessori",
+    "materiale": "Nappa di agnello",
+    "prezzo": 330,
     "colori": [
-      "blu"
+      "nero",
+      "bordeaux"
     ],
     "taglie": [
-      "48",
-      "50",
-      "52"
+      "Unica"
     ],
     "disponibilita": [
       {
-        "colore": "blu",
-        "taglia": "48",
-        "quantita": 10
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 9
       },
       {
-        "colore": "blu",
-        "taglia": "50",
-        "quantita": 10
-      },
-      {
-        "colore": "blu",
-        "taglia": "52",
-        "quantita": 10
+        "colore": "bordeaux",
+        "taglia": "Unica",
+        "quantita": 9
       }
     ],
-    "nuovoArrivo": true
+    "nuovoArrivo": false
   }
 ]

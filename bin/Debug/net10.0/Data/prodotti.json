@@ -22,6 +22,68 @@
       "54",
       "56"
     ],
+    "disponibilita": [
+      {
+        "colore": "cammello",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "54",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "56",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio",
+        "taglia": "54",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio",
+        "taglia": "56",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": false
   },
   {
@@ -46,6 +108,68 @@
       "52",
       "54",
       "56"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu notte",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "54",
+        "quantita": 10
+      },
+      {
+        "colore": "blu notte",
+        "taglia": "56",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "54",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio perla",
+        "taglia": "56",
+        "quantita": 10
+      }
     ],
     "nuovoArrivo": false
   },
@@ -72,6 +196,68 @@
       "54",
       "56"
     ],
+    "disponibilita": [
+      {
+        "colore": "grigio medio",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio medio",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio medio",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio medio",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio medio",
+        "taglia": "54",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio medio",
+        "taglia": "56",
+        "quantita": 10
+      },
+      {
+        "colore": "antracite",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "antracite",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "antracite",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "antracite",
+        "taglia": "52",
+        "quantita": 10
+      },
+      {
+        "colore": "antracite",
+        "taglia": "54",
+        "quantita": 10
+      },
+      {
+        "colore": "antracite",
+        "taglia": "56",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": false
   },
   {
@@ -97,6 +283,68 @@
       "44",
       "45"
     ],
+    "disponibilita": [
+      {
+        "colore": "tortora",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "tortora",
+        "taglia": "41",
+        "quantita": 10
+      },
+      {
+        "colore": "tortora",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "tortora",
+        "taglia": "43",
+        "quantita": 10
+      },
+      {
+        "colore": "tortora",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "tortora",
+        "taglia": "45",
+        "quantita": 10
+      },
+      {
+        "colore": "marrone",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "marrone",
+        "taglia": "41",
+        "quantita": 10
+      },
+      {
+        "colore": "marrone",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "marrone",
+        "taglia": "43",
+        "quantita": 10
+      },
+      {
+        "colore": "marrone",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "marrone",
+        "taglia": "45",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": true
   },
   {
@@ -116,6 +364,18 @@
     ],
     "taglie": [
       "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu",
+        "taglia": "Unica",
+        "quantita": 10
+      },
+      {
+        "colore": "bordeaux",
+        "taglia": "Unica",
+        "quantita": 10
+      }
     ],
     "nuovoArrivo": false
   },
@@ -141,6 +401,58 @@
       "44",
       "46"
     ],
+    "disponibilita": [
+      {
+        "colore": "avorio",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "avorio",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "avorio",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "avorio",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "avorio",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "verde salvia",
+        "taglia": "46",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": true
   },
   {
@@ -164,6 +476,58 @@
       "42",
       "44",
       "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cammello",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "cammello",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio chiaro",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio chiaro",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio chiaro",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio chiaro",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "grigio chiaro",
+        "taglia": "46",
+        "quantita": 10
+      }
     ],
     "nuovoArrivo": false
   },
@@ -189,6 +553,58 @@
       "44",
       "46"
     ],
+    "disponibilita": [
+      {
+        "colore": "bianco",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "46",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": false
   },
   {
@@ -213,6 +629,58 @@
       "44",
       "46"
     ],
+    "disponibilita": [
+      {
+        "colore": "beige",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "beige",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "beige",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "beige",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "beige",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "rosa antico",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "rosa antico",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "rosa antico",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "rosa antico",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "rosa antico",
+        "taglia": "46",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": false
   },
   {
@@ -236,6 +704,58 @@
       "42",
       "44",
       "46"
+    ],
+    "disponibilita": [
+      {
+        "colore": "sabbia",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "sabbia",
+        "taglia": "46",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "42",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "44",
+        "quantita": 10
+      },
+      {
+        "colore": "bianco",
+        "taglia": "46",
+        "quantita": 10
+      }
     ],
     "nuovoArrivo": false
   },
@@ -262,6 +782,68 @@
       "40",
       "41"
     ],
+    "disponibilita": [
+      {
+        "colore": "nero",
+        "taglia": "36",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "37",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "39",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "41",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "36",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "37",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "38",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "39",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "40",
+        "quantita": 10
+      },
+      {
+        "colore": "cipria",
+        "taglia": "41",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": false
   },
   {
@@ -281,6 +863,18 @@
     ],
     "taglie": [
       "Unica"
+    ],
+    "disponibilita": [
+      {
+        "colore": "cognac",
+        "taglia": "Unica",
+        "quantita": 10
+      },
+      {
+        "colore": "nero",
+        "taglia": "Unica",
+        "quantita": 10
+      }
     ],
     "nuovoArrivo": true
   },
@@ -302,6 +896,18 @@
     "taglie": [
       "Unica"
     ],
+    "disponibilita": [
+      {
+        "colore": "grigio",
+        "taglia": "Unica",
+        "quantita": 10
+      },
+      {
+        "colore": "blu",
+        "taglia": "Unica",
+        "quantita": 10
+      }
+    ],
     "nuovoArrivo": false
   },
   {
@@ -322,6 +928,23 @@
       "48",
       "50",
       "52"
+    ],
+    "disponibilita": [
+      {
+        "colore": "blu",
+        "taglia": "48",
+        "quantita": 10
+      },
+      {
+        "colore": "blu",
+        "taglia": "50",
+        "quantita": 10
+      },
+      {
+        "colore": "blu",
+        "taglia": "52",
+        "quantita": 10
+      }
     ],
     "nuovoArrivo": true
   }
