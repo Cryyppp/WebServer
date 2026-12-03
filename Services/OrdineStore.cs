@@ -49,66 +49,41 @@ public sealed class OrdineStore
         }
     }
 
-    public Task<(OrdineResponse? Ordine, string? Errore, bool ProdottoInesistente)> CreaAsync(
+    public Task<(OrdineResponse? Ordine, string? Errore, bool ProdottoInesistente, bool NonDisponibile)> CreaAsync(
         OrdineInput input,
         CancellationToken cancellationToken)
     {
         cancellationToken.ThrowIfCancellationRequested();
 
         if (string.IsNullOrWhiteSpace(input.NomeCliente))
-            return Task.FromResult<(OrdineResponse?, string?, bool)>((null, "Il nome del cliente e obbligatorio.", false));
+            return Task.FromResult<(OrdineResponse?, string?, bool, bool)>((null, "Il nome del cliente e obbligatorio.", false, false));
         if (string.IsNullOrWhiteSpace(input.Email))
-            return Task.FromResult<(OrdineResponse?, string?, bool)>((null, "L'e-mail del cliente e obbligatoria.", false));
+            return Task.FromResult<(OrdineResponse?, string?, bool, bool)>((null, "L'e-mail del cliente e obbligatoria.", false, false));
         if (input.Righe is null || input.Righe.Count == 0)
-            return Task.FromResult<(OrdineResponse?, string?, bool)>((null, "L'ordine deve contenere almeno una riga.", false));
+            return Task.FromResult<(OrdineResponse?, string?, bool, bool)>((null, "L'ordine deve contenere almeno una riga.", false, false));
 
         lock (_lock)
         {
-            var righe = new List<RigaOrdine>();
-
-            foreach (var riga in input.Righe)
+            var prenotazione = _prodotti.RiservaDisponibilita(input.Righe, cancellationToken);
+            if (prenotazione.Righe is null)
             {
-                cancellationToken.ThrowIfCancellationRequested();
-
-                if (riga.Quantita <= 0)
-                    return Task.FromResult<(OrdineResponse?, string?, bool)>((null, "La quantita deve essere maggiore di zero.", false));
-
-                var prodotto = _prodotti.GetPerId(riga.ProdottoId);
-                if (prodotto is null)
-                {
-                    var errore = $"Il prodotto {riga.ProdottoId} non esiste.";
-                    return Task.FromResult<(OrdineResponse?, string?, bool)>((null, errore, true));
-                }
-
-                var colore = riga.Colore?.Trim();
-                if (!string.IsNullOrWhiteSpace(colore) &&
-                    !prodotto.Colori.Any(c => c.Equals(colore, StringComparison.OrdinalIgnoreCase)))
-                {
-                    var colori = string.Join(", ", prodotto.Colori);
-                    return Task.FromResult<(OrdineResponse?, string?, bool)>(
-                        (null, $"Colore non valido per il prodotto {prodotto.Id}. Colori ammessi: {colori}.", false));
-                }
-
-                var taglia = riga.Taglia?.Trim();
-                if (!string.IsNullOrWhiteSpace(taglia) &&
-                    !prodotto.Taglie.Any(t => t.Equals(taglia, StringComparison.OrdinalIgnoreCase)))
-                {
-                    var taglie = string.Join(", ", prodotto.Taglie);
-                    return Task.FromResult<(OrdineResponse?, string?, bool)>(
-                        (null, $"Taglia non valida per il prodotto {prodotto.Id}. Taglie ammesse: {taglie}.", false));
-                }
-
-                righe.Add(new RigaOrdine
-                {
-                    ProdottoId = prodotto.Id,
-                    Sku = prodotto.Sku,
-                    Nome = prodotto.Nome,
-                    Colore = colore,
-                    Taglia = taglia,
-                    Quantita = riga.Quantita,
-                    PrezzoUnitario = prodotto.Prezzo
-                });
+                return Task.FromResult<(OrdineResponse?, string?, bool, bool)>((
+                    null,
+                    prenotazione.Errore,
+                    prenotazione.ProdottoInesistente,
+                    prenotazione.NonDisponibile));
             }
+
+            var righe = prenotazione.Righe.Select(r => new RigaOrdine
+            {
+                ProdottoId = r.ProdottoId,
+                Sku = r.Sku,
+                Nome = r.Nome,
+                Colore = r.Colore,
+                Taglia = r.Taglia,
+                Quantita = r.Quantita,
+                PrezzoUnitario = r.PrezzoUnitario
+            }).ToList();
 
             var id = _ordini.Count == 0 ? 1 : _ordini.Max(o => o.Id) + 1;
             var ordine = new Ordine
@@ -123,8 +98,18 @@ public sealed class OrdineStore
             };
 
             _ordini.Add(ordine);
-            Salva();
-            return Task.FromResult<(OrdineResponse?, string?, bool)>((ToResponse(ordine), null, false));
+            try
+            {
+                Salva();
+            }
+            catch
+            {
+                _ordini.Remove(ordine);
+                _prodotti.RipristinaDisponibilita(prenotazione.Righe);
+                throw;
+            }
+
+            return Task.FromResult<(OrdineResponse?, string?, bool, bool)>((ToResponse(ordine), null, false, false));
         }
     }
 

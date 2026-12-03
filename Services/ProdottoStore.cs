@@ -72,6 +72,168 @@ public class ProdottoStore
         }
     }
 
+    public (List<RigaOrdineResponse>? Righe, string? Errore, bool ProdottoInesistente, bool NonDisponibile)
+        RiservaDisponibilita(IReadOnlyList<RigaOrdineInput> righe, CancellationToken cancellationToken)
+    {
+        lock (_lock)
+        {
+            var richieste = new List<(Prodotto Prodotto, string Colore, string Taglia, int Quantita, int Indice, int Disponibili)>();
+
+            foreach (var riga in righe)
+            {
+                cancellationToken.ThrowIfCancellationRequested();
+
+                if (riga.Quantita <= 0)
+                    return (null, "La quantita deve essere maggiore di zero.", false, false);
+
+                var prodotto = _prodotti.FirstOrDefault(p => p.Id == riga.ProdottoId);
+                if (prodotto is null)
+                    return (null, $"Il prodotto {riga.ProdottoId} non esiste.", true, false);
+
+                if (prodotto.Disponibilita.Count > 0 &&
+                    prodotto.Disponibilita.All(d => d.Quantita <= 0))
+                {
+                    return (null, $"{prodotto.Nome}: attualmente non disponibile.", false, true);
+                }
+
+                var (coloreScelto, erroreColore) = RisolviOpzione(prodotto.Colori, riga.Colore, "colore", prodotto.Nome);
+                if (erroreColore is not null) return (null, erroreColore, false, false);
+
+                var (tagliaScelta, erroreTaglia) = RisolviOpzione(prodotto.Taglie, riga.Taglia, "taglia", prodotto.Nome);
+                if (erroreTaglia is not null) return (null, erroreTaglia, false, false);
+
+                var colore = coloreScelto ?? "";
+                var taglia = tagliaScelta ?? "";
+                var indice = prodotto.Disponibilita.FindIndex(d =>
+                    string.Equals(d.Colore, colore, StringComparison.OrdinalIgnoreCase) &&
+                    string.Equals(d.Taglia, taglia, StringComparison.OrdinalIgnoreCase));
+                var disponibili = indice < 0 ? 0 : prodotto.Disponibilita[indice].Quantita;
+
+                richieste.Add((prodotto, colore, taglia, riga.Quantita, indice, disponibili));
+            }
+
+            var aggregati = richieste
+                .GroupBy(r => (r.Prodotto.Id, r.Colore, r.Taglia))
+                .Select(gruppo => new
+                {
+                    Righe = gruppo.ToList(),
+                    Quantita = gruppo.Sum(r => (long)r.Quantita)
+                })
+                .ToList();
+
+            foreach (var gruppo in aggregati)
+            {
+                var variante = gruppo.Righe[0];
+                if (variante.Disponibili == 0)
+                    return (null, $"{variante.Prodotto.Nome}: attualmente non disponibile.", false, true);
+
+                if (gruppo.Quantita > variante.Disponibili)
+                {
+                    var errore = $"Disponibilita insufficiente per {variante.Prodotto.Nome}. " +
+                                 $"Pezzi disponibili: {variante.Disponibili}.";
+                    return (null, errore, false, true);
+                }
+            }
+
+            var risposte = richieste.Select(r => new RigaOrdineResponse(
+                r.Prodotto.Id,
+                r.Prodotto.Sku,
+                r.Prodotto.Nome,
+                r.Colore.Length == 0 ? null : r.Colore,
+                r.Taglia.Length == 0 ? null : r.Taglia,
+                r.Quantita,
+                r.Prodotto.Prezzo,
+                r.Prodotto.Prezzo * r.Quantita)).ToList();
+
+            var modifiche = aggregati.Select(gruppo =>
+            {
+                var variante = gruppo.Righe[0];
+                var disponibilita = variante.Prodotto.Disponibilita[variante.Indice];
+                return (
+                    variante.Prodotto,
+                    variante.Indice,
+                    QuantitaPrecedente: disponibilita.Quantita,
+                    QuantitaNuova: disponibilita.Quantita - (int)gruppo.Quantita);
+            }).ToList();
+
+            foreach (var modifica in modifiche)
+            {
+                var disponibilita = modifica.Prodotto.Disponibilita[modifica.Indice];
+                modifica.Prodotto.Disponibilita[modifica.Indice] =
+                    disponibilita with { Quantita = modifica.QuantitaNuova };
+            }
+
+            try
+            {
+                Salva();
+            }
+            catch
+            {
+                foreach (var modifica in modifiche)
+                {
+                    var disponibilita = modifica.Prodotto.Disponibilita[modifica.Indice];
+                    modifica.Prodotto.Disponibilita[modifica.Indice] =
+                        disponibilita with { Quantita = modifica.QuantitaPrecedente };
+                }
+
+                throw;
+            }
+
+            return (risposte, null, false, false);
+        }
+    }
+
+    public void RipristinaDisponibilita(IReadOnlyList<RigaOrdineResponse> righe)
+    {
+        lock (_lock)
+        {
+            var modifiche = new List<(Prodotto Prodotto, int Indice, int QuantitaPrecedente, int QuantitaNuova)>();
+            foreach (var gruppo in righe.GroupBy(r =>
+                         (r.ProdottoId, Colore: r.Colore ?? "", Taglia: r.Taglia ?? "")))
+            {
+                var prodotto = _prodotti.FirstOrDefault(p => p.Id == gruppo.Key.ProdottoId);
+                if (prodotto is null) continue;
+
+                var indice = prodotto.Disponibilita.FindIndex(d =>
+                    string.Equals(d.Colore, gruppo.Key.Colore, StringComparison.OrdinalIgnoreCase) &&
+                    string.Equals(d.Taglia, gruppo.Key.Taglia, StringComparison.OrdinalIgnoreCase));
+                if (indice < 0) continue;
+
+                var disponibilita = prodotto.Disponibilita[indice];
+                modifiche.Add((
+                    prodotto,
+                    indice,
+                    disponibilita.Quantita,
+                    checked(disponibilita.Quantita + gruppo.Sum(r => r.Quantita))));
+            }
+
+            foreach (var modifica in modifiche)
+            {
+                var disponibilita = modifica.Prodotto.Disponibilita[modifica.Indice];
+                modifica.Prodotto.Disponibilita[modifica.Indice] =
+                    disponibilita with { Quantita = modifica.QuantitaNuova };
+            }
+
+            if (modifiche.Count == 0) return;
+
+            try
+            {
+                Salva();
+            }
+            catch
+            {
+                foreach (var modifica in modifiche)
+                {
+                    var disponibilita = modifica.Prodotto.Disponibilita[modifica.Indice];
+                    modifica.Prodotto.Disponibilita[modifica.Indice] =
+                        disponibilita with { Quantita = modifica.QuantitaPrecedente };
+                }
+
+                throw;
+            }
+        }
+    }
+
     // Menu di navigazione: reparti e categorie con il numero di prodotti
     public List<RepartoMenu> GetMenu(Genere genere)
     {
@@ -147,6 +309,7 @@ public class ProdottoStore
 
     private static void Applica(Prodotto p, ProdottoInput i)
     {
+        var disponibilitaPrecedente = p.Disponibilita;
         p.Nome = i.Nome.Trim();
         p.Descrizione = i.Descrizione?.Trim() ?? "";
         p.Genere = i.Genere;
@@ -157,7 +320,68 @@ public class ProdottoStore
         p.Prezzo = i.Prezzo;
         p.Colori = i.Colori ?? new List<string>();
         p.Taglie = i.Taglie ?? new List<string>();
+        p.Disponibilita = SincronizzaDisponibilita(
+            p.Colori,
+            p.Taglie,
+            i.Disponibilita ?? disponibilitaPrecedente,
+            10);
         p.NuovoArrivo = i.NuovoArrivo;
+    }
+
+    private static List<DisponibilitaVariante> SincronizzaDisponibilita(
+        IReadOnlyCollection<string>? colori,
+        IReadOnlyCollection<string>? taglie,
+        IEnumerable<DisponibilitaVariante>? disponibilitaEsistente,
+        int quantitaPredefinita)
+    {
+        var esistente = disponibilitaEsistente?.Where(d => d is not null).ToList() ?? new();
+        return CreaCombinazioni(colori, taglie)
+            .Select(variante =>
+            {
+                var corrispondente = esistente.FirstOrDefault(d =>
+                    string.Equals(d.Colore, variante.Colore, StringComparison.OrdinalIgnoreCase) &&
+                    string.Equals(d.Taglia, variante.Taglia, StringComparison.OrdinalIgnoreCase));
+                return new DisponibilitaVariante(
+                    variante.Colore,
+                    variante.Taglia,
+                    corrispondente?.Quantita ?? quantitaPredefinita);
+            })
+            .ToList();
+    }
+
+    private static IEnumerable<(string Colore, string Taglia)> CreaCombinazioni(
+        IReadOnlyCollection<string>? colori,
+        IReadOnlyCollection<string>? taglie)
+    {
+        var coloriValidi = colori?.Where(c => !string.IsNullOrWhiteSpace(c)).Distinct(StringComparer.OrdinalIgnoreCase)
+            .DefaultIfEmpty("") ?? new[] { "" };
+        var taglieValide = taglie?.Where(t => !string.IsNullOrWhiteSpace(t)).Distinct(StringComparer.OrdinalIgnoreCase)
+            .DefaultIfEmpty("") ?? new[] { "" };
+
+        return coloriValidi.SelectMany(colore => taglieValide.Select(taglia => (colore, taglia)));
+    }
+
+    private static (string? Valore, string? Errore) RisolviOpzione(
+        IReadOnlyList<string> opzioni,
+        string? scelta,
+        string nomeCampo,
+        string nomeProdotto)
+    {
+        if (opzioni.Count == 0)
+            return string.IsNullOrWhiteSpace(scelta)
+                ? (null, null)
+                : (null, $"{nomeCampo} non valido per {nomeProdotto}.");
+
+        if (string.IsNullOrWhiteSpace(scelta))
+            return opzioni.Count == 1
+                ? (opzioni[0], null)
+                : (null, $"Specifica il {nomeCampo} per {nomeProdotto}.");
+
+        var corrispondente = opzioni.FirstOrDefault(o =>
+            o.Equals(scelta.Trim(), StringComparison.OrdinalIgnoreCase));
+        return corrispondente is null
+            ? (null, $"{nomeCampo} non valido per {nomeProdotto}.")
+            : (corrispondente, null);
     }
 
     private static string GeneraSku(Genere genere, int id) =>
@@ -171,10 +395,31 @@ public class ProdottoStore
         {
             var json = File.ReadAllText(_percorso);
             _prodotti = JsonSerializer.Deserialize<List<Prodotto>>(json, _opzioni) ?? new();
+            var aggiornato = false;
+            foreach (var prodotto in _prodotti)
+            {
+                prodotto.Colori ??= new();
+                prodotto.Taglie ??= new();
+                prodotto.Disponibilita ??= new();
+                var disponibilita = SincronizzaDisponibilita(
+                    prodotto.Colori,
+                    prodotto.Taglie,
+                    prodotto.Disponibilita,
+                    10);
+                if (!prodotto.Disponibilita.SequenceEqual(disponibilita))
+                {
+                    prodotto.Disponibilita = disponibilita;
+                    aggiornato = true;
+                }
+            }
+
+            if (aggiornato) Salva();
             return;
         }
 
         _prodotti = CreaDatiDiEsempio();
+        foreach (var prodotto in _prodotti)
+            prodotto.Disponibilita = SincronizzaDisponibilita(prodotto.Colori, prodotto.Taglie, null, 10);
         Salva();
     }
 

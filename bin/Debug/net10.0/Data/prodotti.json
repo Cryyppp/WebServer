@@ -1,55 +1,5 @@
 [
   {
-    "id": 1,
-    "sku": "UOM-00001",
-    "nome": "Abito monopetto in lana fresca",
-    "descrizione": "Abito sartoriale a due bottoni in lana fresca leggera, ideale per la stagione calda.",
-    "genere": "Uomo",
-    "reparto": "Abbigliamento",
-    "categoria": "abiti",
-    "collezione": "Lana Fresca",
-    "materiale": "100% lana",
-    "prezzo": 2190,
-    "colori": [
-      "grigio antracite",
-      "blu notte"
-    ],
-    "taglie": [
-      "46",
-      "48",
-      "50",
-      "52",
-      "54",
-      "56"
-    ],
-    "nuovoArrivo": false
-  },
-  {
-    "id": 2,
-    "sku": "UOM-00002",
-    "nome": "Blazer destrutturato in lino",
-    "descrizione": "Giacca morbida e senza fodera, in lino naturale con tasche applicate.",
-    "genere": "Uomo",
-    "reparto": "Abbigliamento",
-    "categoria": "giacche-e-blazer",
-    "collezione": "Lino",
-    "materiale": "100% lino",
-    "prezzo": 1850,
-    "colori": [
-      "sabbia",
-      "blu"
-    ],
-    "taglie": [
-      "46",
-      "48",
-      "50",
-      "52",
-      "54",
-      "56"
-    ],
-    "nuovoArrivo": true
-  },
-  {
     "id": 3,
     "sku": "UOM-00003",
     "nome": "Cappotto doppiopetto in cashmere",
@@ -71,32 +21,6 @@
       "52",
       "54",
       "56"
-    ],
-    "nuovoArrivo": false
-  },
-  {
-    "id": 4,
-    "sku": "UOM-00004",
-    "nome": "Camicia in cotone popeline",
-    "descrizione": "Camicia classica con collo italiano e polsini doppi, in popeline di cotone egiziano.",
-    "genere": "Uomo",
-    "reparto": "Abbigliamento",
-    "categoria": "camicie",
-    "collezione": "Essenziali",
-    "materiale": "100% cotone",
-    "prezzo": 395,
-    "colori": [
-      "bianco",
-      "azzurro"
-    ],
-    "taglie": [
-      "38",
-      "39",
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
     ],
     "nuovoArrivo": false
   },

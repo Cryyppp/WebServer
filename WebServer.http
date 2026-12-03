@@ -4,28 +4,33 @@
 GET {{WebServer_HostAddress}}/prodotti/
 Accept: application/json
 
-### Aggiorna il prodotto con ID 1
-PUT {{WebServer_HostAddress}}/prodotti/1
+### Aggiorna il prodotto con ID 17
+PUT {{WebServer_HostAddress}}/prodotti/17
 Content-Type: application/json
 
 {
-  "nome": "Abito monopetto in lana fresca aggiornato",
-  "descrizione": "Abito sartoriale aggiornato in lana fresca.",
+  "nome": "Giacca in lana aggiornata",
+  "descrizione": "Giacca leggera in lana aggiornata.",
   "genere": "Uomo",
   "reparto": "Abbigliamento",
-  "categoria": "abiti",
-  "collezione": "Lana Fresca",
+  "categoria": "giacche-e-blazer",
+  "collezione": "Lana",
   "materiale": "100% lana",
-  "prezzo": 2250,
-  "colori": ["grigio antracite", "blu notte"],
-  "taglie": ["46", "48", "50", "52", "54", "56"],
-  "nuovoArrivo": false
+  "prezzo": 990,
+  "colori": ["blu"],
+  "taglie": ["48", "50", "52"],
+  "disponibilita": [
+    { "colore": "blu", "taglia": "48", "quantita": 10 },
+    { "colore": "blu", "taglia": "50", "quantita": 10 },
+    { "colore": "blu", "taglia": "52", "quantita": 10 }
+  ],
+  "nuovoArrivo": true
 }
 
 ### Elimina il prodotto con ID 16
 DELETE {{WebServer_HostAddress}}/prodotti/16
 
-### Crea un ordine
+### Crea un ordine (se si ripete fino a esaurire la variante, risponde 409)
 POST {{WebServer_HostAddress}}/ordini/
 Content-Type: application/json
 
@@ -35,15 +40,10 @@ Content-Type: application/json
   "note": "Consegna in negozio",
   "righe": [
     {
-      "prodottoId": 1,
+      "prodottoId": 17,
       "quantita": 1,
-      "colore": "blu notte",
-      "taglia": "50"
-    },
-    {
-      "prodottoId": 8,
-      "quantita": 2,
-      "colore": "blu"
+      "colore": "blu",
+      "taglia": "48"
     }
   ]
 }

@@ -27,8 +27,12 @@ public class Prodotto
     public decimal Prezzo { get; set; }
     public List<string> Colori { get; set; } = new();
     public List<string> Taglie { get; set; } = new();
+    public List<DisponibilitaVariante> Disponibilita { get; set; } = new();
     public bool NuovoArrivo { get; set; }
 }
+
+/// <summary>Quantità disponibile per una combinazione di colore e taglia.</summary>
+public sealed record DisponibilitaVariante(string Colore, string Taglia, int Quantita);
 
 // Dati che il client invia in POST/PUT (Id e Sku li decide il server)
 public record ProdottoInput(
@@ -42,7 +46,8 @@ public record ProdottoInput(
     decimal Prezzo,
     List<string>? Colori,
     List<string>? Taglie,
-    bool NuovoArrivo);
+    bool NuovoArrivo,
+    List<DisponibilitaVariante>? Disponibilita = null);
 
 // Filtri opzionali che il client può passare nell'URL (?collezione=Cashmere&ordina=prezzo-desc ...)
 public record FiltroProdotti(

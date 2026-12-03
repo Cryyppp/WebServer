@@ -155,7 +155,7 @@ prodotti.MapDelete("/{id:int}", Results<NoContent, NotFound> (int id, ProdottoSt
 // ---------------------------------------------------------------
 var ordini = app.MapGroup("/ordini");
 
-ordini.MapPost("/", async Task<Results<Created<OrdineResponse>, BadRequest<string>, NotFound<string>>> (
+ordini.MapPost("/", async Task<Results<Created<OrdineResponse>, BadRequest<string>, NotFound<string>, Conflict<string>>> (
     OrdineInput input, OrdineStore store, CancellationToken cancellationToken) =>
 {
     var risultato = await store.CreaAsync(input, cancellationToken);
@@ -165,16 +165,17 @@ ordini.MapPost("/", async Task<Results<Created<OrdineResponse>, BadRequest<strin
         return TypedResults.Created($"/ordini/{ordine.Id}", ordine);
     }
 
-    return risultato.ProdottoInesistente
-        ? TypedResults.NotFound(risultato.Errore!)
-        : TypedResults.BadRequest(risultato.Errore!);
+    if (risultato.ProdottoInesistente) return TypedResults.NotFound(risultato.Errore!);
+    if (risultato.NonDisponibile) return TypedResults.Conflict(risultato.Errore!);
+    return TypedResults.BadRequest(risultato.Errore!);
 })
 .WithName("CreateOrdine")
 .WithSummary("Crea un nuovo ordine")
-.WithDescription("Crea un ordine verificando i prodotti, i colori, le taglie e le quantita.")
+.WithDescription("Crea un ordine verificando varianti e disponibilita e decrementando le scorte.")
 .Produces<OrdineResponse>(StatusCodes.Status201Created)
 .Produces<string>(StatusCodes.Status400BadRequest)
-.Produces<string>(StatusCodes.Status404NotFound);
+.Produces<string>(StatusCodes.Status404NotFound)
+.Produces<string>(StatusCodes.Status409Conflict);
 
 ordini.MapGet("/", async Task<Ok<IReadOnlyList<OrdineResponse>>> (
     OrdineStore store, CancellationToken cancellationToken) =>
@@ -215,6 +216,30 @@ static string? Valida(ProdottoInput i)
     if (string.IsNullOrWhiteSpace(i.Nome)) return "Il nome è obbligatorio.";
     if (i.Prezzo <= 0) return "Il prezzo deve essere maggiore di zero.";
     if (string.IsNullOrWhiteSpace(i.Categoria)) return "La categoria è obbligatoria.";
+    if (i.Disponibilita?.Any(d => d is null || d.Quantita < 0) == true)
+        return "La disponibilita non puo avere quantita negative.";
+
+    if (i.Disponibilita is not null)
+    {
+        var combinazioni = (i.Colori ?? new List<string>())
+            .Where(c => !string.IsNullOrWhiteSpace(c))
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .DefaultIfEmpty("")
+            .SelectMany(colore => (i.Taglie ?? new List<string>())
+                .Where(t => !string.IsNullOrWhiteSpace(t))
+                .Distinct(StringComparer.OrdinalIgnoreCase)
+                .DefaultIfEmpty("")
+                .Select(taglia => (Colore: colore, Taglia: taglia)))
+            .ToList();
+
+        if (i.Disponibilita.Count != combinazioni.Count ||
+            combinazioni.Any(c => i.Disponibilita.Count(d =>
+                string.Equals(d.Colore, c.Colore, StringComparison.OrdinalIgnoreCase) &&
+                string.Equals(d.Taglia, c.Taglia, StringComparison.OrdinalIgnoreCase)) != 1))
+        {
+            return "Specifica una disponibilita per ogni combinazione di colore e taglia.";
+        }
+    }
 
     var slug = i.Categoria.Trim().ToLowerInvariant();
     if (!CatalogoMenu.Esiste(i.Genere, i.Reparto, slug))
